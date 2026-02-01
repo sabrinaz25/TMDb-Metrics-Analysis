@@ -1,0 +1,431 @@
+genre_ids,id,original_language,original_title,popularity,release_date,title,vote_average,vote_count,budget,runtime,revenue,production_companies,production_countries
+"[18, 27, 14]",1062722,en,Frankenstein,485.1768,2025-10-17,Frankenstein,7.795,1558,120000000,152,144496,"['Double Dare You', 'Demilo Films', 'Bluegrass 7']","['United States of America', 'Canada']"
+"[28, 53, 80]",1054867,en,One Battle After Another,415.1173,2025-09-23,One Battle After Another,7.5,1481,130000000,162,200300000,"['Warner Bros. Pictures', 'Ghoulardi Film Company', 'Domain Entertainment']",['United States of America']
+"[28, 35, 10751]",1248226,en,Playdate,309.1327,2025-11-05,Playdate,6.301,214,0,95,0,"['Nickel City Pictures', 'Wide Awake Pictures', 'A Higher Standard', 'Gramercy Park Media', 'Arcana Studio', 'Industry Entertainment Partners']","['United States of America', 'Canada']"
+"[28, 12, 14]",1116465,zh,传说,356.6402,2024-07-05,A Legend,6.6,79,0,129,11242056,"['Bona Film Group', 'Just Creative Studio', 'Shanghai Lix Entertainment']","['China', 'Hong Kong']"
+"[28, 80, 53]",1419406,zh,捕风追影,487.4401,2025-08-16,The Shadow's Edge,6.4,66,0,142,702538,"['iQIYI Pictures', 'Tao Piao Piao', 'Hairun Pictures Company', 'Dong Fang Chen Xiang']","['China', 'Hong Kong']"
+"[28, 12, 27]",1084222,en,Operation Blood Hunt,281.7381,2024-12-12,Operation Blood Hunt,6.955,33,0,94,0,"['Hillin Entertainment', 'BGG Capital', 'Benetone Films']","['Thailand', 'United States of America']"
+"[28, 18, 80, 53]",1128650,zh,誤判,275.1012,2024-12-08,The Prosecutor,6.992,127,38500000,117,128093757,"['Mandarin Motion Pictures', 'China’s Huace Pictures', 'Super Bullet Pictures']","['China', 'Hong Kong']"
+"[28, 878, 12]",1242898,en,Predator: Badlands,242.3671,2025-11-05,Predator: Badlands,7.409,380,105000000,107,136304860,"['20th Century Studios', 'Lawrence Gordon Productions', 'Davis Entertainment', 'Toberoff Productions', 'TSG Entertainment']",['United States of America']
+"[28, 53, 80]",1296504,en,Stand Your Ground,227.713,2025-05-09,Stand Your Ground,4.809,47,0,100,0,"['Highfield Grange Studios', 'Daniel Stisen Productions']",['United States of America']
+"[80, 28, 18]",1429738,th,ตี๋ใหญ่ ฤกษ์ดาวโจร,196.2454,2025-11-12,Tee Yai: Born to Be Bad,5.0,25,0,117,0,['18 Tanwa'],['Thailand']
+"[878, 53]",755898,en,War of the Worlds,204.3148,2025-07-29,War of the Worlds,4.315,736,0,91,0,"['Universal Pictures', 'Bazelevs', 'Patrick Aiello Productions']",['United States of America']
+"[28, 12, 14]",297802,en,Aquaman,139.9508,2018-12-07,Aquaman,6.872,14570,160000000,143,1152028393,"['Warner Bros. Pictures', 'The Safran Company', 'DC Films']",['United States of America']
+"[27, 53]",1468417,en,First Moon,178.2808,2025-05-06,First Moon,4.441,34,0,97,0,[],[]
+"[53, 80, 9648]",425274,en,Now You See Me: Now You Don't,182.0123,2025-11-12,Now You See Me: Now You Don't,6.321,173,90000000,112,77900000,"['Secret Hideout', 'Lionsgate', 'Epic Films', 'Reese Wernick Productions', 'Summit Entertainment', 'The Fusion Media']","['United States of America', 'Australia']"
+"[27, 53]",1197137,en,Black Phone 2,160.3682,2025-10-15,Black Phone 2,6.925,534,30000000,114,127886300,"['Blumhouse Productions', 'Universal Pictures', 'Crooked Highway', 'Divide / Conquer']",['United States of America']
+"[16, 28]",1539104,ja,劇場版 呪術廻戦「渋谷事変 特別編集版」×「死滅回游 先行上映」,171.4579,2025-11-07,JUJUTSU KAISEN: Execution -Shibuya Incident x The Culling Game Begins-,3.4,21,0,88,0,"['MAPPA', 'TOHO', 'MBS', 'Shueisha', 'Sumzap']",['Japan']
+"[16, 28, 14, 53]",1311031,ja,劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来,162.6078,2025-07-18,Demon Slayer: Kimetsu no Yaiba Infinity Castle,7.6,557,20000000,156,740400000,"['ufotable', 'Aniplex', 'Shueisha']",['Japan']
+"[28, 12, 53, 80, 18]",7451,en,xXx,136.9395,2002-08-09,xXx,6.0,4661,70000000,124,277448382,['Revolution Studios'],['United States of America']
+"[16, 28, 10749, 14]",1218925,ja,チェンソーマン レゼ篇,131.2585,2025-09-19,Chainsaw Man - The Movie: Reze Arc,7.789,209,4100000,100,168300000,['MAPPA'],['Japan']
+"[27, 14, 28, 53]",1214140,en,Orang Ikan,125.6968,2025-05-08,Monster Island,5.586,70,0,83,0,"['Gorylah Pictures', 'SC Films International', 'Zhao Wei Films', 'Tigon Pictures', 'Yaman Films', 'Splendid Film', 'Amasia Entertainment', 'Causeway Media Productions', 'Onle Pte Ltd', ""S'YA Concept""]","['Japan', 'Singapore', 'Germany', 'United Kingdom', 'United States of America']"
+"[10749, 14, 12]",967941,en,Wicked: For Good,127.5446,2025-11-16,Wicked: For Good,6.0,75,150000000,137,0,"['Universal Pictures', 'Marc Platt Productions']",['United States of America']
+"[28, 35]",1161617,en,Code 3,112.0027,2025-09-12,Code 3,6.624,117,0,100,12140,"['Wayfarer Studios', 'Circle of Confusion', 'Electro Corduroy Entertainment', 'Realdream', 'Silver Hearts Productions']",['United States of America']
+"[16, 10751, 35, 12, 14]",1117857,en,In Your Dreams,107.0771,2025-11-07,In Your Dreams,7.159,70,0,87,0,"['Kuku Studios', 'Netflix Animation Studios']",['United States of America']
+"[27, 53]",1134278,fr,Maraé,102.8729,2024-07-11,Pacific Fear,4.382,34,0,89,0,"['Darklight Content', 'Nolita']",['France']
+"[27, 9648]",937941,en,Shelby Oaks,94.0845,2025-10-02,Shelby Oaks,5.7,44,1400000,91,2350523,"['Paper Street Pictures', 'Intrepid Pictures', 'HLBRK Entertainment', 'Title Media']","['United States of America', 'Belgium']"
+"[16, 10751, 35, 12, 9648]",1084242,en,Zootopia 2,93.2229,2025-11-26,Zootopia 2,10.0,1,0,107,0,['Walt Disney Animation Studios'],['United States of America']
+"[53, 28]",1025527,fr,Six jours,91.8246,2024-12-11,Abyss,5.9,76,0,95,0,"['Empreinte Cinéma', 'SND', 'Pictanovo', 'Région Hauts-de-France']",['France']
+"[14, 10402, 35, 16]",803796,en,KPop Demon Hunters,89.4165,2025-06-20,KPop Demon Hunters,8.2,1920,100000000,96,24619953,['Sony Pictures Animation'],['United States of America']
+"[35, 18, 80]",1242419,en,Roofman,89.0437,2025-10-08,Roofman,7.2,172,18000000,126,17246758,"['Limelight', 'High Frequency Entertainment', '51 Entertainment', 'Miramax', 'Von Waaden Entertainment', 'FilmNation Entertainment', 'Hunting Lane Films']",['United States of America']
+"[16, 14, 28, 12]",1026821,zh,大雨,87.9697,2024-01-12,The Storm,6.2,10,0,102,0,"['Horgos Coloroom Pictures', 'CHARM ANIMATION']",['China']
+"[878, 12, 28]",617126,en,The Fantastic 4: First Steps,82.8807,2025-07-23,The Fantastic 4: First Steps,7.052,2434,200000000,115,520652419,"['Marvel Studios', 'Kevin Feige Productions']",['United States of America']
+"[12, 28, 27]",1511789,en,Captain Hook: The Cursed Tides,82.2883,2025-07-11,Captain Hook: The Cursed Tides,4.923,39,0,90,0,['Rêvasser Films'],['United Kingdom']
+"[28, 53, 878]",798645,en,The Running Man,77.1914,2025-11-11,The Running Man,6.9,124,110000000,133,28200000,"['Paramount Pictures', 'Complete Fiction', 'Genre Films', 'Domain Entertainment']","['United States of America', 'United Kingdom']"
+"[35, 10402]",1425122,en,A Very Jonas Christmas Movie,76.5392,2025-11-10,A Very Jonas Christmas Movie,6.9,37,0,78,0,"['20th Television', 'Copper Cup Entertainment', 'The Walk-Up Company', 'Temple Hill Entertainment', 'Fishbach Productions', 'Powered by Jonas']",['United States of America']
+"[80, 28]",1096563,en,End of Loyalty,71.5846,2023-03-07,End of Loyalty,5.429,7,0,90,0,[],[]
+[27],1038392,en,The Conjuring: Last Rites,71.1667,2025-09-03,The Conjuring: Last Rites,6.988,1305,55000000,136,494538844,"['New Line Cinema', 'Atomic Monster', 'The Safran Company', 'Domain Entertainment']",['United States of America']
+"[27, 53, 18]",1229910,en,Kryptic,65.4595,2025-06-09,Kryptic,5.059,17,0,96,0,"['Z56film', 'The Garden Productions', 'Goodbye Productions']","['Canada', 'United Kingdom']"
+"[28, 53]",575265,en,Mission: Impossible - The Final Reckoning,63.8309,2025-05-17,Mission: Impossible - The Final Reckoning,7.267,2098,400000000,170,598056261,"['Paramount Pictures', 'Skydance Media', 'TC Productions']",['United States of America']
+"[16, 12, 35]",1316147,en,Grand Prix of Europe,62.3069,2025-07-24,Grand Prix of Europe,7.3,20,0,98,2917068,"['Mack Media', 'Mack Animation', 'MACK Magic', 'Timeless Films', 'Warner Bros. Film Productions Germany']","['Germany', 'United Kingdom']"
+"[35, 27, 53]",1215106,th,หมู่บ้านโคกะโหลก,59.6784,2025-11-06,Ko Ga Loak Village,3.8,5,0,99,0,"['M Studio', 'Channel 7 HD']",['Thailand']
+"[53, 28, 12]",1280450,en,Stolen Girl,59.0847,2025-09-04,Stolen Girl,6.574,81,26000000,110,92691,"['Voltage Pictures', 'Vigorous Pictures', 'Hangtime International Pictures', 'Anjulia Productions', 'Braven Films']","['United Kingdom', 'United States of America']"
+"[28, 18, 53]",861451,kn,Martin,56.0742,2024-10-11,Martin,4.063,24,17647000,147,3247000,"['Uday K Mehta Productions', 'Vasavi Enterprises']",['India']
+"[28, 53]",1305717,en,Hunting Grounds,55.5654,2025-05-16,Hunting Grounds,6.678,59,0,89,0,"['Kemodo Entertainment', 'High Star Entertainment']",['Canada']
+"[10749, 35]",1401318,en,A Merry Little Ex-Mas,49.4782,2025-11-12,A Merry Little Ex-Mas,6.578,58,0,91,0,['Hartbreak Films'],['United States of America']
+"[9648, 53, 27]",1012582,en,Bury Me When I'm Dead,46.2573,2025-07-14,Bury Me When I'm Dead,5.357,7,0,90,0,"['Plenty Good', 'Slow Peach', '80/90']",['United States of America']
+[27],1561969,hi,बारामूला,47.1811,2025-11-06,Baramulla,5.474,19,0,120,0,"['B62 Studios', 'Jio Studios']",['India']
+"[28, 35, 878]",338969,en,The Toxic Avenger Unrated,51.1189,2025-08-28,The Toxic Avenger Unrated,6.182,203,0,102,3328938,"['Legendary Pictures', 'Troma Entertainment']",['United States of America']
+"[18, 10749, 14]",402431,en,Wicked,55.3795,2024-11-20,Wicked,6.9,2553,150000000,162,758854096,"['Universal Pictures', 'Marc Platt Productions']",['United States of America']
+"[35, 36]",145341,pl,Pułkownik Kwiatkowski,43.1882,1996-05-10,Colonel Kwiatkowski,6.7,30,0,123,0,"['Ikam', 'Telewizja Polska', 'Agencja Produkcji Filmowej']",['Poland']
+"[878, 12, 28]",1234821,en,Jurassic World Rebirth,51.0978,2025-07-01,Jurassic World Rebirth,6.383,2506,180000000,134,868349601,"['Universal Pictures', 'Amblin Entertainment']",['United States of America']
+"[16, 12, 10751, 35]",1214130,en,Stitch Head,50.864,2025-10-16,Stitch Head,7.2,6,34800000,92,3455841,"['GFM Animation', 'Rabbits Black', 'Aniventure', 'GRINGO films GmbH', ""Fabrique d'images"", 'Senator Film', 'Traumhaus Studios', 'Assemblage Entertainment', 'Wild Bunch']","['Germany', 'France', 'Luxembourg', 'India', 'United States of America', 'United Kingdom']"
+"[878, 12, 28]",1061474,en,Superman,50.3586,2025-07-09,Superman,7.412,3833,225000000,130,615800000,"['DC Studios', 'Troll Court Entertainment', 'The Safran Company', 'Domain Entertainment']",['United States of America']
+"[27, 35, 14, 18]",1284120,no,Den stygge stesøsteren,44.4048,2025-03-07,The Ugly Stepsister,7.326,674,4250000,109,5325096,"['Mer Film', 'Lava Films', 'MOTOR', 'Scanbox Production', 'Zentropa International Sweden', 'Mediefondet Zefyr', 'Film i Väst']","['Denmark', 'Norway', 'Poland', 'Sweden']"
+"[28, 80, 53]",1072699,pl,Druga Furioza,45.6741,2025-10-14,Inside Furioza,6.571,63,0,166,0,['2 Hungry Crocodiles'],['Poland']
+"[28, 14, 27, 53]",793387,ko,거룩한 밤: 데몬 헌터스,43.4882,2025-04-30,Holy Night: Demon Hunters,6.674,69,0,92,6500000,"['Big Punch Pictures', 'Nova Film']",['South Korea']
+"[28, 27, 10752]",1257009,en,Primitive War,43.5791,2025-08-21,Primitive War,6.8,162,0,133,217753,['Sparke Films'],['Australia']
+"[80, 18, 53]",559969,en,El Camino: A Breaking Bad Movie,60.0474,2019-10-11,El Camino: A Breaking Bad Movie,7.045,5388,0,123,0,"['Sony Pictures Television', 'Gran Via Productions', 'High Bridge Productions']",['United States of America']
+"[16, 28, 12, 35]",1310672,ja,風都探偵 仮面ライダースカルの肖像,44.6401,2024-11-08,Fuuto PI: The Portrait of Kamen Rider Skull,7.857,7,0,82,0,"['Ishimori Production', 'Toei Video Company', 'Studio KAI', 'Toei Company']",['Japan']
+"[27, 14, 10749]",1246049,fr,Dracula,47.265,2025-07-30,Dracula,7.065,415,52000000,129,21897132,"['EuropaCorp', 'Luc Besson Production', 'TF1 Films Production', 'SND', 'Kinology', 'Actarus Productions']",['France']
+"[28, 18]",911430,en,F1,41.1899,2025-06-25,F1,7.804,2606,250000000,156,626222234,"['Plan B Entertainment', 'Jerry Bruckheimer Films', 'Dawn Apollo Films', 'Apple Studios', 'Monolith Pictures']",['United States of America']
+"[28, 53]",1007734,en,Nobody 2,44.1567,2025-08-13,Nobody 2,7.061,969,25000000,89,38802325,"['Universal Pictures', '87North Productions', 'OPE Partners', 'Eighty Two Films']",['United States of America']
+"[10749, 18]",1156594,es,Culpa nuestra,48.0288,2025-10-15,Our Fault,7.537,509,0,112,0,"['Pokeepsie Films', 'Amazon MGM Studios']","['Spain', 'United States of America']"
+"[35, 10749]",1403735,te,లైలా,39.3822,2025-02-14,Laila,5.2,6,0,134,0,['Shine Screens'],['India']
+"[14, 10751, 28, 12]",1087192,en,How to Train Your Dragon,38.1105,2025-06-06,How to Train Your Dragon,7.999,2188,150000000,125,635213100,"['DreamWorks Animation', 'Marc Platt Productions']",['United States of America']
+"[18, 53]",1160360,en,If I Had Legs I'd Kick You,54.1511,2025-10-10,If I Had Legs I'd Kick You,6.609,23,0,113,21263,"['A24', 'Central Pictures', 'Fat City', 'Bronxburgh']",['United States of America']
+"[878, 28, 12]",24428,en,The Avengers,38.7371,2012-04-25,The Avengers,7.853,34002,220000000,143,1518815515,['Marvel Studios'],['United States of America']
+"[53, 27, 878]",604079,en,The Long Walk,37.4778,2025-09-10,The Long Walk,6.937,794,20000000,108,54054069,"['Lionsgate', 'about:blank', 'Vertigo Entertainment', 'Media Capital Technologies']",['United States of America']
+"[16, 12, 10751, 35]",269149,en,Zootopia,37.2315,2016-02-11,Zootopia,7.751,17074,150000000,109,1025521689,['Walt Disney Animation Studios'],['United States of America']
+"[28, 80, 53]",1186350,ml,മാർക്കോ,36.4202,2024-12-20,Marco,6.582,85,3467000,145,11559000,['Cubes Entertainments'],['India']
+"[878, 12, 28]",533533,en,TRON: Ares,34.4012,2025-10-08,TRON: Ares,6.3,403,180000000,119,134300000,"['Walt Disney Pictures', 'Sean Bailey Productions']",['United States of America']
+"[878, 12, 14]",83533,en,Avatar: Fire and Ash,36.882,2025-12-17,Avatar: Fire and Ash,0.0,0,250000000,192,0,"['20th Century Studios', 'Lightstorm Entertainment', 'TSG Entertainment']",['United States of America']
+"[10751, 35, 80, 12, 16]",1175942,en,The Bad Guys 2,35.046,2025-07-24,The Bad Guys 2,7.8,519,80000000,104,224738330,['DreamWorks Animation'],['United States of America']
+"[18, 10749, 53]",1010581,es,Culpa mía,38.998,2023-06-08,My Fault,7.765,3921,0,117,0,"['Pokeepsie Films', 'Amazon Studios']",['Spain']
+"[12, 18, 878]",157336,en,Interstellar,34.3711,2014-11-05,Interstellar,8.462,38249,165000000,169,746606706,"['Legendary Pictures', 'Syncopy', 'Lynda Obst Productions']","['United Kingdom', 'United States of America']"
+[80],941109,en,Play Dirty,32.0499,2025-09-30,Play Dirty,6.657,456,2500000,125,0,"['Team Downey', 'Amazon MGM Studios']",['United States of America']
+"[35, 14]",1114967,en,Good Fortune,33.1382,2025-10-14,Good Fortune,7.177,209,30000000,98,18145814,"['Lionsgate', 'Media Capital Technologies', 'Oh Brudder Productions']",['United States of America']
+"[35, 10751]",1328913,es,Padre no hay más que uno 5: Nido repleto,32.0912,2025-06-26,Padre no hay más que uno 5: Nido repleto,6.333,24,0,100,0,"['Atresmedia', 'Bowfinger', 'Padre 5 nido repleto', 'Irusoin', 'Esto También Pasará', 'Sony Pictures Entertainment Iberia']",['Spain']
+"[27, 53]",1010756,en,The Strangers: Chapter 2,33.689,2025-09-25,The Strangers: Chapter 2,6.026,133,8000000,98,21293765,"['Lionsgate', 'Fifth Element Productions', 'Sherbone Media', 'Lipsync Productions', 'Stream Media']","['United Kingdom', 'United States of America']"
+"[99, 36]",1262299,es,El Apocalipsis de san Juan,31.1712,2024-10-07,El Apocalipsis de san Juan,8.3,56,0,110,0,['Caravel Films'],['Argentina']
+[18],1299209,pt,O Filho de Mil Homens,34.1861,2025-10-30,The Son of a Thousand Men,5.6,4,0,0,0,"['Biônica Filmes', 'Barry Company']",['Brazil']
+"[28, 12]",1086910,en,The Lost Princess,31.9446,2025-10-16,The Lost Princess,6.282,39,0,105,0,"['H Films', 'LineDrive Studio']","['United States of America', 'Morocco']"
+"[10752, 53, 28]",1009640,en,Valiant One,30.3662,2025-01-30,Valiant One,6.846,78,10000000,86,1236630,"['Monarch Media', 'Goldmann Pictures', 'Brightlight Pictures']","['United States of America', 'Canada']"
+"[10749, 18]",1327862,en,Regretting You,33.0179,2025-10-22,Regretting You,7.197,71,30000000,116,53985704,"['Harbinger Pictures', 'Frayed Pages Media', 'Domain Entertainment', 'Constantin Film']","['United States of America', 'Germany']"
+"[10751, 878, 35, 12]",552524,en,Lilo & Stitch,33.0556,2025-05-17,Lilo & Stitch,7.2,1831,100000000,108,1037247842,"['Walt Disney Pictures', 'Rideback']",['United States of America']
+[18],1301844,es,Belén,30.7982,2025-09-18,Belén,7.8,13,0,105,0,"['K & S Films', 'Amazon MGM Studios']","['Argentina', 'United States of America']"
+"[35, 18]",1169789,en,Bob Trevino Likes It,27.7071,2025-03-20,Bob Trevino Likes It,7.5,77,0,102,237416,"[""Laymon's Terms"", 'Five By Eight Productions', 'Purple Suit Factory', 'Off Media', 'Myriad Pictures', 'BondIt Media Capital', 'ArtImage Entertainment', 'Daydream Studios', 'Seasick Studios']",['United States of America']
+"[16, 35, 12, 53]",1107216,fr,Falcon Express,29.3546,2025-07-02,Pets on a Train,6.9,28,0,87,3082436,"['TAT Productions', 'Apollo Films', 'France Télévisions', 'France 3 Cinéma', 'Cine+ OCS', 'CNC', 'OCS', 'Canal+', 'Procirep-Angoa', 'Sacem', 'Cinémage 18', 'Kinology']","['France', 'United States of America']"
+"[27, 53]",1380998,es,The Book,25.8981,2024-11-08,The Book,7.5,2,0,0,0,"['La Caja de Expresiones', 'BHC Creativa']",[]
+"[16, 14, 12, 28]",980477,zh,哪吒之魔童闹海,30.56,2025-01-29,Ne Zha 2,8.037,456,80000000,144,2150000000,"['Chengdu Coco Cartoon', 'Beijing Enlight Pictures', 'Beijing Enlight Media', 'Chengdu Zizai Jingjie Culture Media', 'Beijing Coloroom Technology']",['China']
+"[28, 53, 80]",541671,en,Ballerina,30.2603,2025-06-04,Ballerina,7.3,1972,90000000,125,137258395,"['Thunder Road', '87Eleven', 'Lionsgate']",['United States of America']
+"[27, 53, 80]",1519168,en,The Jester 2,28.8346,2025-09-15,The Jester 2,6.314,35,0,87,146237,"['Traverse Terror', 'Epic Pictures']",['United States of America']
+"[10749, 35]",1446358,ar,عريس وعروستين,26.3172,2025-11-06,Groom & Two Brides,6.6,10,0,0,0,['Eagle Films'],['United Arab Emirates']
+"[28, 35, 80]",1035259,en,The Naked Gun,29.5559,2025-07-30,The Naked Gun,6.516,1083,42000000,85,102147396,"['Fuzzy Door Productions', 'Paramount Pictures', 'Domain Entertainment']",['United States of America']
+"[16, 10402]",1496735,zh,原神：尘间星旅,24.9373,2025-06-12,Genshin Impact: Star Odyssey,0.0,0,0,3,0,"['miHoYo Anime', 'HOYO-MiX']",[]
+"[27, 9648]",1078605,en,Weapons,30.6215,2025-08-04,Weapons,7.3,2361,38000000,129,265894217,"['New Line Cinema', 'Subconscious', 'Vertigo Entertainment', 'BoulderLight Pictures', 'Domain Entertainment']",['United States of America']
+"[53, 80]",75656,en,Now You See Me,30.8075,2013-05-29,Now You See Me,7.332,16191,75000000,116,351723989,"['Summit Entertainment', 'K/O Paper Products', 'SOIXAN7E QUIN5E', 'See Me Louisiana']","['United States of America', 'France']"
+"[27, 53]",756999,en,The Black Phone,28.6277,2022-06-16,The Black Phone,7.6,5501,16000000,103,161441914,"['Blumhouse Productions', 'Crooked Highway']",['United States of America']
+"[35, 14, 10751]",1125257,en,Freakier Friday,28.5539,2025-08-06,Freakier Friday,6.9,428,42000000,110,152889065,"['Walt Disney Pictures', 'Burr! Productions', 'Gunn Films']",['United States of America']
+"[28, 80, 53]",1267319,ko,사마귀,28.0516,2025-09-26,Mantis,6.202,104,0,113,0,['See Át Film'],['South Korea']
+"[16, 28, 878, 53]",1376434,en,Predator: Killer of Killers,26.0566,2025-06-05,Predator: Killer of Killers,7.873,956,0,85,0,"['20th Century Studios', 'Davis Entertainment', 'Lawrence Gordon Productions', 'Toberoff Productions']",['United States of America']
+"[10751, 35, 12, 16]",1280282,en,Gabby's Dollhouse: The Movie,27.8679,2025-09-13,Gabby's Dollhouse: The Movie,6.7,39,32000000,98,67600000,['DreamWorks Animation'],['United States of America']
+"[28, 12, 53]",1109086,hi,वॉर 2,26.6349,2025-08-13,War 2,5.524,42,47000000,173,3096145,['Yash Raj Films'],['India']
+"[10751, 14, 35, 12, 28]",950387,en,A Minecraft Movie,28.1837,2025-03-31,A Minecraft Movie,6.355,2502,150000000,101,957949195,"['Warner Bros. Pictures', 'Legendary Pictures', 'Mojang Studios', 'Vertigo Entertainment', 'On the Roam', 'Domain Entertainment']","['Sweden', 'United States of America']"
+"[28, 10752, 53, 36]",1328803,en,Prisoner of War,26.0666,2025-09-19,Prisoner of War,7.225,118,2000000,113,0,"['Brand in Motion', 'Myriad Entertainment Corp.', 'Odyssey Motion Pictures', 'Reality RR Studios']","['Philippines', 'United States of America']"
+"[878, 53, 18, 9648, 16, 27]",56362,ja,ルー=ガルー 忌避すべき狼,28.0357,2010-08-28,Loups=Garous,4.8,18,0,99,0,"['Production I.G', 'Trans Arts', 'Toei Company']",['Japan']
+"[27, 9648]",574475,en,Final Destination Bloodlines,28.5184,2025-05-14,Final Destination Bloodlines,7.1,2382,50000000,110,315630814,"['New Line Cinema', 'Practical Pictures', 'Freshman Year', 'Fireside Films', 'Domain Entertainment']",['United States of America']
+"[27, 53]",474350,en,It Chapter Two,26.5586,2019-09-04,It Chapter Two,6.838,9242,79000000,169,473123154,"['New Line Cinema', 'Vertigo Entertainment', 'Double Dream', 'Rideback']",['United States of America']
+"[16, 10751]",1497036,en,Dr. Seuss's The Sneetches,24.6477,2025-11-03,Dr. Seuss's The Sneetches,7.714,7,0,45,0,['Brown Bag Films'],['Ireland']
+[18],329724,fr,En équilibre,26.9576,2015-04-15,In Harmony,5.913,86,0,88,0,"['Cinéfrance 1888', 'Mandarin Film']",['France']
+[18],480681,no,En affære,26.8154,2018-10-05,An Affair,5.449,59,0,92,0,['FilmBros'],['Norway']
+"[10749, 878, 53]",950396,en,The Gorge,27.0613,2025-02-13,The Gorge,7.677,3161,70000000,128,0,"['Skydance Media', 'Crooked Highway', 'Apple Studios']",['United States of America']
+"[878, 28, 53]",169,en,Predator 2,24.9178,1990-11-21,Predator 2,6.293,3599,35000000,108,57120318,"['Davis Entertainment', 'Lawrence Gordon Productions', 'Silver Pictures', '20th Century Fox']",['United States of America']
+[35],1191666,fr,Le Routard,24.5093,2025-04-02,The Rookie Guide,4.7,37,0,85,0,"['White and Yellow Films', 'StudioCanal']",['France']
+"[18, 10402]",244786,en,Whiplash,28.5832,2014-10-10,Whiplash,8.375,16053,3300000,107,50307484,"['Bold Films', 'Blumhouse Productions', 'Right of Way Films']",['United States of America']
+"[878, 80, 53]",701387,en,Bugonia,26.5699,2025-10-23,Bugonia,7.675,359,50000000,119,15263053,"['Element Pictures', 'Square Peg', 'Fremantle', 'Pith Quest Films', 'Fruit Tree', 'CJ ENM']","['Greece', 'Ireland', 'South Korea', 'United States of America']"
+"[35, 10749, 18]",1340828,en,A Little Women's Christmas,26.7789,2024-11-23,A Little Women's Christmas,7.5,4,0,83,0,"['Great American Media', 'True Brand Entertainment', 'Third Coast Film', 'Rebel Rocket Entertainment', 'Empress of Soul Productions']",['United States of America']
+"[16, 12, 35, 10751]",1022789,en,Inside Out 2,26.6191,2024-06-11,Inside Out 2,7.551,6249,200000000,97,1698863816,['Pixar'],['United States of America']
+"[12, 14]",673,en,Harry Potter and the Prisoner of Azkaban,26.2783,2004-05-31,Harry Potter and the Prisoner of Azkaban,8.0,22549,130000000,141,789804554,"['Warner Bros. Pictures', '1492 Pictures', 'Heyday Films', 'P of A Productions']","['United Kingdom', 'United States of America']"
+"[28, 12, 878]",76600,en,Avatar: The Way of Water,26.1669,2022-12-14,Avatar: The Way of Water,7.6,13051,350000000,192,2330224914,"['20th Century Studios', 'Lightstorm Entertainment', 'TSG Entertainment']",['United States of America']
+"[80, 9648, 27, 53]",37342,en,Maniac,26.1126,1963-05-20,Maniac,6.088,40,0,86,0,['Hammer Film Productions'],['United Kingdom']
+"[28, 10752]",1223601,fi,Sisu 2,25.9218,2025-10-21,Sisu: Road to Revenge,8.0,8,12200000,89,755000,"['Cosmic Snowball', 'Good Chaos', 'Subzero Film Entertainment']","['Finland', 'United Kingdom']"
+"[10751, 35, 12, 16, 878]",1022787,en,Elio,25.6456,2025-06-18,Elio,6.977,658,150000000,98,153797125,['Pixar'],['United States of America']
+"[12, 14]",671,en,Harry Potter and the Philosopher's Stone,25.5864,2001-11-16,Harry Potter and the Philosopher's Stone,7.9,28818,125000000,152,976475550,"['Warner Bros. Pictures', 'Heyday Films', '1492 Pictures']","['United Kingdom', 'United States of America']"
+"[18, 80]",278,en,The Shawshank Redemption,25.0715,1994-09-23,The Shawshank Redemption,8.711,29225,25000000,142,28341469,['Castle Rock Entertainment'],['United States of America']
+"[28, 80, 53]",1197306,en,A Working Man,24.908,2025-03-26,A Working Man,6.702,1641,40000000,116,99068160,"['Cedar Park Entertainment', 'BlockFilm', 'Punch Palace Productions', 'Balboa Productions', 'Black Bear Pictures', 'Fifth Season', 'CAT5']","['United Kingdom', 'United States of America']"
+"[28, 53, 18]",1119878,en,Ice Road: Vengeance,24.8799,2025-06-27,Ice Road: Vengeance,6.3,514,0,113,0,"['Code Entertainment', 'Shivhans Pictures', 'Envision Media Arts', 'The Solution']",['United States of America']
+"[28, 878, 53]",1071585,en,M3GAN 2.0,23.6789,2025-06-25,M3GAN 2.0,7.4,980,25000000,120,39085942,"['Blumhouse Productions', 'Atomic Monster', 'Divide / Conquer']",['United States of America']
+"[53, 28, 878]",766507,en,Prey,22.2501,2022-08-02,Prey,7.674,7345,65000000,100,0,"['20th Century Studios', 'Davis Entertainment', 'Lawrence Gordon Productions']",['United States of America']
+"[10749, 35]",644090,en,"Love, Guaranteed",27.2191,2020-09-02,"Love, Guaranteed",6.386,657,0,90,0,[],['United States of America']
+[37],1357886,it,Django Undisputed,23.4776,2024-04-22,Django Undisputed,5.85,10,3,84,0,"['Saturnia Pictures', 'Minerva Pictures', 'Roswellfilm']",['Italy']
+"[27, 53]",1339772,id,Pengantin Setan,23.872,2025-01-16,The Devil's Bride,7.0,7,0,78,0,['MVP Pictures'],['Indonesia']
+"[10751, 35, 12, 16, 14]",502356,en,The Super Mario Bros. Movie,23.1183,2023-04-05,The Super Mario Bros. Movie,7.603,10069,100000000,93,1362000000,"['Universal Pictures', 'Illumination', 'Nintendo']","['Japan', 'United States of America']"
+"[28, 80, 53]",1382406,zh,惊天大营救,22.6563,2024-12-05,Striking Rescue,7.454,141,0,106,0,"['Youku', 'TMeng Pictures']",['China']
+"[35, 18]",783558,fr,Envole-moi,19.6204,2021-05-19,Fly Me Away,6.747,85,0,93,0,"['Chapter 2', 'France 2 Cinéma', 'Pathé']","['France', 'Italy']"
+"[27, 9648, 53]",1202863,sv,Ur mörkret,21.9811,2024-03-22,From Darkness,6.393,14,0,95,0,"['Eyra Media', 'Pentagram Film']",['Sweden']
+"[878, 28, 53]",346910,en,The Predator,21.2719,2018-09-05,The Predator,5.629,4942,88000000,107,160542134,"['Davis Entertainment', 'TSG Entertainment', '20th Century Fox']",['United States of America']
+"[18, 36]",1386792,tr,Lefter: Bir Ordinaryüs Hikayesi,22.4833,2025-11-13,Lefter: The Story of the Ordinarius,6.4,8,0,0,0,"['TAFF Pictures', 'Ark Pictures']",['Turkey']
+"[18, 10749]",15842,da,En kærlighedshistorie,20.8027,2001-10-26,Kira's Reason: A Love Story,5.5,12,0,93,0,['Nimbus Film'],['Denmark']
+[53],1290159,en,A House of Dynamite,23.1209,2025-10-02,A House of Dynamite,6.376,783,0,112,181125,"['First Light', 'Prologue Entertainment', 'Kingsgate Films']",['United States of America']
+"[12, 28, 878]",299536,en,Avengers: Infinity War,22.9119,2018-04-25,Avengers: Infinity War,8.235,31146,300000000,149,2052415039,['Marvel Studios'],['United States of America']
+"[28, 878, 12]",27205,en,Inception,21.1473,2010-07-15,Inception,8.37,38226,160000000,148,839030630,"['Legendary Pictures', 'Syncopy', 'Warner Bros. Pictures']","['United Kingdom', 'United States of America']"
+[53],1362315,en,The Hand That Rocks the Cradle,29.2221,2025-10-16,The Hand That Rocks the Cradle,5.739,67,0,105,0,"['20th Century Studios', 'Radar Pictures', 'Department M']",['United States of America']
+"[28, 12, 14, 878]",19995,en,Avatar,22.3516,2009-12-15,Avatar,7.594,32817,237000000,162,2923706026,"['Dune Entertainment', 'Lightstorm Entertainment', '20th Century Fox', 'Ingenious Film Partners']","['United States of America', 'United Kingdom']"
+"[27, 28, 53]",1233413,en,Sinners,21.2662,2025-04-16,Sinners,7.5,2908,90000000,138,365878513,"['Warner Bros. Pictures', 'Proximity Media', 'Domain Entertainment']",['United States of America']
+"[16, 878, 10751, 12, 18]",1184918,en,The Wild Robot,21.8783,2024-09-12,The Wild Robot,8.318,5498,78000000,102,331982078,['DreamWorks Animation'],['United States of America']
+"[27, 53, 80, 9648]",1169210,en,The Mannequin,20.6475,2025-08-24,The Mannequin,5.813,16,0,85,0,['Shatterproof Films'],['United States of America']
+"[12, 14]",674,en,Harry Potter and the Goblet of Fire,22.5927,2005-11-16,Harry Potter and the Goblet of Fire,7.8,21590,150000000,157,895921036,"['Warner Bros. Pictures', 'Heyday Films', 'Patalex IV Productions']","['United Kingdom', 'United States of America']"
+[27],1373276,es,Eran brujas,22.393,2025-09-08,They Were Witches,4.667,3,20000,100,0,['Dinamogeno Films'],['Mexico']
+"[27, 53]",346364,en,It,22.2481,2017-09-06,It,7.238,19806,35000000,135,704242888,"['New Line Cinema', 'Vertigo Entertainment', 'Lin Pictures', 'KatzSmith Productions']",['United States of America']
+"[18, 9648, 53]",1236470,en,The Lost Bus,22.1999,2025-09-19,The Lost Bus,7.148,459,0,130,0,"['Blumhouse Productions', 'Comet Pictures', 'Apple Studios']",['United States of America']
+[99],336474,en,The BLVD,22.0511,1999-01-01,The BLVD,6.0,1,0,63,0,['Pythagoras Film'],['United States of America']
+"[10751, 35, 14]",8871,en,How the Grinch Stole Christmas,21.9758,2000-11-17,How the Grinch Stole Christmas,6.8,7935,123000000,104,345800000,"['Universal Pictures', 'Imagine Entertainment', 'LUNI Productions', 'Dr. Seuss Enterprises']","['Germany', 'United States of America']"
+"[12, 14]",672,en,Harry Potter and the Chamber of Secrets,21.9708,2002-11-13,Harry Potter and the Chamber of Secrets,7.705,22978,100000000,161,876688482,"['Warner Bros. Pictures', 'Heyday Films', '1492 Pictures', 'MIRACLE Productions']","['United Kingdom', 'United States of America', 'Germany']"
+"[18, 12, 878, 10749]",1381,en,The Fountain,21.9238,2006-11-22,The Fountain,6.902,2963,35000000,96,15304890,"['Regency Enterprises', 'Protozoa Pictures', 'New Regency Pictures']",['United States of America']
+"[27, 53, 9648]",1330421,en,Bone Lake,21.8849,2025-10-02,Bone Lake,6.1,64,1000000,94,1688650,"['LD Entertainment', 'Door Number 3 Films']",['United States of America']
+"[18, 80]",238,en,The Godfather,21.6694,1972-03-14,The Godfather,8.684,22070,6000000,175,245066411,"['Paramount Pictures', 'Alfran Productions']",['United States of America']
+"[18, 10749]",597,en,Titanic,21.4169,1997-11-18,Titanic,7.9,26479,200000000,194,2264162353,"['Paramount Pictures', '20th Century Fox', 'Lightstorm Entertainment']",['United States of America']
+"[80, 18, 35]",106646,en,The Wolf of Wall Street,21.3282,2013-12-25,The Wolf of Wall Street,8.027,25178,100000000,180,407038432,"['Red Granite Pictures', 'Appian Way', 'Sikelia Productions', 'EMJAG Productions']",['United States of America']
+"[10751, 16, 10402, 12]",354912,en,Coco,21.3189,2017-10-27,Coco,8.201,20426,175000000,105,814641172,['Pixar'],['United States of America']
+"[35, 27]",541099,en,DeadTectives,21.2457,2019-09-13,DeadTectives,5.904,83,0,92,0,"['Bad Idea', 'BondIt', 'Dark Factory Entertainment', 'Exit Strategy Productions', 'Little Maniac Entertainment', 'Particular Crowd']",['United States of America']
+"[10749, 18]",1422211,mn,Дур тачаалын эрэлд,21.1206,2025-01-23,The Pursuit of Lust,6.2,8,0,38,0,['Mongolian Film Industry Association'],['Mongolia']
+"[53, 27, 9648, 18]",954388,en,Arenas Mortales,21.0254,2023-08-31,Quicksand,6.286,103,0,86,0,"['Sangre Films', '222 Pictures', ""Dawn's Light"", 'Elemental Stories']","['Colombia', 'United States of America']"
+"[28, 878, 12]",986056,en,Thunderbolts*,20.323,2025-04-30,Thunderbolts*,7.31,2892,180000000,127,382436917,"['Marvel Studios', 'Kevin Feige Productions']",['United States of America']
+"[10751, 14, 35, 12, 16]",1226863,en,The Super Mario Galaxy Movie,20.7318,2026-04-01,The Super Mario Galaxy Movie,0.0,0,0,0,0,"['Illumination', 'Universal Pictures', 'Nintendo']","['Japan', 'United States of America']"
+"[12, 14, 28]",120,en,The Lord of the Rings: The Fellowship of the Ring,20.6657,2001-12-18,The Lord of the Rings: The Fellowship of the Ring,8.4,26602,93000000,179,871368364,"['New Line Cinema', 'WingNut Films', 'The Saul Zaentz Company']","['New Zealand', 'United States of America']"
+"[10751, 35, 16, 878]",519182,en,Despicable Me 4,20.4805,2024-06-20,Despicable Me 4,7.013,2975,100000000,94,969597394,"['Universal Pictures', 'Illumination']",['United States of America']
+"[28, 18, 53]",111983,en,Human Timebomb,20.3035,1996-02-27,Live Wire: Human Timebomb,5.0,6,0,98,0,['Nu Image'],['United States of America']
+[27],39176,en,The Awakening,20.2378,1980-07-09,The Awakening,5.5,80,0,105,8415112,"['EMI Films', 'Robert H. Solo Productions']","['United Kingdom', 'United States of America']"
+"[27, 53]",513224,en,The Executioners,20.2062,2018-03-27,The Executioners,3.9,48,0,92,0,"['West Arts', 'Voltage Pictures', 'Smoke Hammer Media', 'Explorer Entertainment', 'BIC Production']",['United States of America']
+[28],1053008,en,Fight Another Day,20.1015,2024-10-09,Fight Another Day,5.053,19,0,108,0,"['High Star Entertainment', 'Kemodo Entertainment']",['Canada']
+"[28, 12, 16, 10751]",9806,en,The Incredibles,20.0924,2004-11-05,The Incredibles,7.719,18411,92000000,115,631442092,['Pixar'],['United States of America']
+"[35, 10749]",2105,en,American Pie,20.0703,1999-07-09,American Pie,6.599,8027,11000000,95,235483004,"['Universal Pictures', 'Zide-Perry Productions']",['United States of America']
+"[18, 10749]",1232449,nl,Young Hearts,20.0347,2024-10-26,Young Hearts,8.5,168,0,99,129692,"['Polar Bear Films', 'Family Affair Films', 'Kwassa Films']","['Belgium', 'Netherlands']"
+"[27, 53]",1306525,id,Abadi Nan Jaya,20.0143,2025-10-22,The Elixir,6.1,139,0,118,0,['Mowin Pictures'],['Indonesia']
+"[18, 28, 80, 53]",155,en,The Dark Knight,19.9729,2008-07-16,The Dark Knight,8.5,34707,185000000,152,1004558444,"['Warner Bros. Pictures', 'Legendary Pictures', 'Syncopy', 'DC']","['United Kingdom', 'United States of America']"
+"[28, 35, 14]",845781,en,Red One,19.845,2024-10-31,Red One,7.036,2722,250000000,124,185700759,"['Seven Bucks Productions', 'The Detective Agency', 'Chris Morgan Productions', 'Amazon MGM Studios']",['United States of America']
+"[36, 18, 53, 10752]",1214931,en,Nuremberg,19.7811,2025-11-06,Nuremberg,7.361,18,11800000,148,3883295,"['Bluestone Entertainment', 'Walden Media', 'Filmsquad', 'Titan Media', 'Mythology Entertainment']","['United States of America', 'Hungary']"
+"[18, 10749]",1156593,es,Culpa tuya,19.5673,2024-12-26,Your Fault,7.132,1454,0,118,0,"['Pokeepsie Films', 'Amazon MGM Studios']","['Spain', 'United States of America']"
+"[10751, 14, 35, 12]",1108427,en,Moana,19.5536,2026-07-08,Moana,0.0,0,0,0,0,"['Walt Disney Pictures', 'Seven Bucks Productions', 'Flynn Picture Company']",['United States of America']
+[18],1478178,es,Los bárbaros,19.4375,2025-06-20,Los bárbaros,7.333,3,0,102,0,"['Pantalla Partida', 'El Sueño Eterno Pictures', 'Lima 9']","['Spain', 'Peru']"
+"[12, 14, 28]",22,en,Pirates of the Caribbean: The Curse of the Black Pearl,19.4297,2003-07-09,Pirates of the Caribbean: The Curse of the Black Pearl,7.815,21603,140000000,143,655011224,"['Walt Disney Pictures', 'Jerry Bruckheimer Films']",['United States of America']
+"[16, 35, 14, 12, 10751]",808,en,Shrek,19.3898,2001-05-18,Shrek,7.753,18117,60000000,90,488628188,"['Pacific Data Images', 'DreamWorks Animation', 'DreamWorks Pictures']",['United States of America']
+"[35, 80]",12153,en,White Chicks,19.385,2004-06-23,White Chicks,6.937,4316,37000000,109,113100000,"['Revolution Studios', 'Wayans Bros. Entertainment', 'Gone North Productions']",['United States of America']
+"[18, 10752]",423,en,The Pianist,19.3714,2002-09-17,The Pianist,8.38,9769,35000000,150,120098945,"['Bac Films', 'Heritage Films', 'Studio Babelsberg', 'R.P. Productions', 'StudioCanal', 'Canal+', 'Runteam']","['France', 'Germany', 'Poland', 'United Kingdom']"
+"[16, 10751, 14]",14836,en,Coraline,19.368,2009-02-05,Coraline,7.896,8650,60000000,100,185860104,"['LAIKA', 'Pandemonium']",['United States of America']
+"[27, 878, 53]",1086260,en,The Astronaut,19.3306,2025-09-26,The Astronaut,5.9,82,0,90,0,"['Fuller Media', 'The Wonder Company', 'Wild Atlantic Pictures']",['United States of America']
+"[16, 35, 10751, 14]",927254,en,The Twits,19.2939,2025-10-17,The Twits,6.076,66,0,99,0,"['Jellyfish Pictures', 'The Roald Dahl Story Company', 'Netflix Animation Studios']","['United Kingdom', 'United States of America']"
+[99],286407,en,Mission Blue,19.2251,2014-01-30,Mission Blue,7.4,43,0,94,0,"['True Blue Films', 'Insurgent Docs', 'Diamond Docs']",['United States of America']
+"[53, 28, 14]",1250,en,Ghost Rider,19.2223,2007-01-15,Ghost Rider,5.58,6243,110000000,114,228738393,"['Crystal Sky Pictures', 'Relativity Media', 'Columbia Pictures', 'Marvel Studios', 'Canarsie']",['United States of America']
+"[27, 53]",1228246,en,Five Nights at Freddy's 2,19.049,2025-12-03,Five Nights at Freddy's 2,0.0,0,51000000,104,0,"['Blumhouse Productions', 'Scott Cawthon Productions']",['United States of America']
+"[12, 28, 878, 14]",920708,te,వారణాసి,19.0379,,Vāranāsi,0.0,0,136250000,0,0,"['Sri Durga Arts', 'Showing Business']",['India']
+"[35, 10749, 10770]",417936,en,Accidentally Engaged,18.941,2016-03-05,Accidentally Engaged,6.1,116,0,86,0,[],[]
+[18],1469141,ja,Dear Stranger／ディア・ストレンジャー,18.9322,2025-09-12,Dear Stranger,8.6,7,0,138,0,"['Rollin Studios', 'Toei Company', 'ROJI', 'Lou Lou Film Studio']","['Japan', 'Taiwan', 'United States of America']"
+"[12, 14, 28]",122,en,The Lord of the Rings: The Return of the King,18.8775,2003-12-17,The Lord of the Rings: The Return of the King,8.49,25671,94000000,201,1118888979,"['New Line Cinema', 'WingNut Films', 'The Saul Zaentz Company']","['New Zealand', 'United States of America']"
+"[12, 28, 14]",13494,en,Red Sonja,18.861,2025-07-31,Red Sonja,5.8,136,0,110,265091,"['Millennium Media', 'Mark Canton Productions', 'Courtney Solomon Productions', 'Campbell Grobman Films']",['United States of America']
+"[28, 80, 53]",866398,en,The Beekeeper,18.8326,2024-01-08,The Beekeeper,7.276,3874,35000000,106,152720535,"['Miramax', 'Cedar Park Entertainment', 'Punch Palace Productions']","['United Kingdom', 'United States of America']"
+"[16, 10751, 14]",936108,en,Smurfs,18.0674,2025-07-05,Smurfs,5.933,216,58000000,89,104758972,"['Paramount Animation', 'Marcy Media', 'Peyo Productions', 'Domain Entertainment', 'International Motion Picture Studios (IMPS)', 'Lafig Belgium', 'Paramount Pictures']","['United States of America', 'Belgium']"
+"[878, 28, 27]",1241470,en,Osiris,18.5697,2025-07-25,Osiris,6.402,138,0,108,0,"['Roosevelt Film Lab', 'Denton Film', 'Burning Tractor']",['United States of America']
+"[18, 10749, 14]",24420,en,The Time Traveler's Wife,18.5385,2009-08-14,The Time Traveler's Wife,6.936,2606,39000000,107,101344412,"['New Line Cinema', 'Plan B Entertainment', 'Nick Wechsler Productions']",['United States of America']
+"[36, 18]",760329,en,The Smashing Machine,18.5561,2025-10-01,The Smashing Machine,6.407,193,50000000,123,10057115,"['A24', 'Seven Bucks Productions', 'Out for the Count', 'Magnetic Fields Entertainment']",['United States of America']
+"[27, 53, 9648]",1328402,en,The People In The Walls,16.6247,2024-08-01,The People In The Walls,5.2,6,0,93,0,['MGI Films'],['United States of America']
+"[16, 28, 12, 14]",987400,es,Batman Azteca: Choque de imperios,15.6892,2025-09-18,Aztec Batman: Clash of Empires,7.814,118,0,90,0,"['Warner Bros. Animation', 'Ánima Estudios', 'Chatrone', 'Particular Crowd', 'DC']","['United States of America', 'Mexico']"
+"[28, 12, 18]",1011477,en,Karate Kid: Legends,17.5962,2025-05-08,Karate Kid: Legends,7.105,960,45000000,94,105456077,"['Columbia Pictures', 'Sunswept Entertainment', 'TSG Entertainment']",['United States of America']
+"[16, 14, 18, 10402]",1374686,en,Light of the World,17.5754,2025-09-04,Light of the World,9.0,5,20000000,84,2595702,"['Salvation Poem Project', 'Epipheo', 'Lighthouse Studios']","['United States of America', 'Ireland']"
+"[28, 80, 53]",1388451,te,Bhairavam,17.3092,2025-05-30,Bhairavam,3.0,1,0,155,0,[],['India']
+"[35, 16]",617512,fr,La Vague,23.232,2015-09-03,La Vague,0.0,0,0,6,0,['ESMA'],['France']
+"[35, 10751, 12]",772,en,Home Alone 2: Lost in New York,18.113,1992-11-15,Home Alone 2: Lost in New York,6.768,10191,18000000,120,358994850,"['20th Century Fox', 'Hughes Entertainment']",['United States of America']
+"[28, 16]",601980,ja,グリザイア：ファントムトリガー THE ANIMATION,12.8578,2019-03-15,Grisaia: Phantom Trigger the Animation,5.9,11,0,90,0,['Bibury Animation Studios'],['Japan']
+[99],1426518,en,Being Eddie,17.9637,2025-11-11,Being Eddie,7.469,16,0,103,0,"['Levels Audio', 'MakeMake']",['United States of America']
+"[12, 10751, 14]",411,en,"The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",17.9226,2005-12-07,"The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",7.136,11156,180000000,143,745013115,"['Walt Disney Pictures', 'Walden Media', 'C.S. Lewis Company']","['United Kingdom', 'United States of America']"
+"[9648, 53, 18]",210577,en,Gone Girl,17.5523,2014-10-01,Gone Girl,7.889,19411,61000000,149,370890259,"['20th Century Fox', 'Regency Enterprises']",['United States of America']
+"[12, 14, 28]",58,en,Pirates of the Caribbean: Dead Man's Chest,17.9041,2006-07-06,Pirates of the Caribbean: Dead Man's Chest,7.372,16706,200000000,151,1066179747,"['Walt Disney Pictures', 'Jerry Bruckheimer Films', 'Second Mate Productions']",['United States of America']
+"[14, 18, 10749]",8966,en,Twilight,17.8535,2008-11-20,Twilight,6.285,14071,37000000,122,393616788,"['Summit Entertainment', 'Temple Hill Entertainment', 'Maverick Films', 'Imprint Entertainment', 'Goldcrest', 'Aura Films']","['United Kingdom', 'United States of America']"
+"[18, 10749]",55107,fr,L'ennui,17.8383,1998-11-14,L'ennui,5.2,52,0,122,0,"['Gemini Films', 'Ima Films', 'Madragoa Filmes', 'CNC', 'Canal+']","['Portugal', 'France']"
+"[18, 53]",1033148,en,Die My Love,17.8162,2025-10-06,Die My Love,6.763,38,20000000,119,2610583,"['Excellent Cadaver', 'Sikelia Productions', 'Black Label Media']",['United States of America']
+"[10749, 35, 80, 14]",854,en,The Mask,17.8011,1994-07-29,The Mask,6.973,10835,23000000,101,351583407,"['Dark Horse Entertainment', 'New Line Cinema']",['United States of America']
+"[18, 10749]",1549517,tl,Balahibong Pusa,17.7829,2025-11-28,Balahibong Pusa,0.0,0,0,0,0,"['Vivamax', 'Pelikula Indiopendent']",['Philippines']
+"[80, 53, 35]",1245993,en,Caught Stealing,17.7661,2025-08-26,Caught Stealing,6.903,529,40000000,107,31101846,"['Protozoa Pictures', 'TSG Entertainment', 'Columbia Pictures']",['United States of America']
+"[10749, 18]",829557,pl,365 dni: Ten dzień,17.7525,2022-04-26,365 Days: This Day,5.931,1784,0,111,0,"['Ekipa', 'Open Mind Production']",['Poland']
+"[9648, 35, 80]",445571,en,Game Night,17.7112,2018-02-15,Game Night,6.846,6073,37000000,100,117501013,"['New Line Cinema', 'Aggregate Films', 'Davis Entertainment']",['United States of America']
+"[28, 9648, 878, 53]",198663,en,The Maze Runner,17.6582,2014-09-10,The Maze Runner,7.192,17689,34000000,113,348319861,"['Ingenious Media', 'The Gotham Group', 'Dayday Films', 'Temple Hill Entertainment', 'TSG Entertainment', '20th Century Fox']","['United States of America', 'United Kingdom']"
+[18],1241752,tl,Rita,17.6513,2024-03-22,Rita,6.158,19,0,113,0,['Vivamax'],['Philippines']
+"[28, 878, 12]",912649,en,Venom: The Last Dance,17.5982,2024-10-22,Venom: The Last Dance,6.683,3846,120000000,109,478937618,"['Columbia Pictures', 'Pascal Pictures', 'Matt Tolmach Productions', 'Hutch Parker Entertainment', 'Arad Productions']",['United States of America']
+"[28, 12, 878]",634649,en,Spider-Man: No Way Home,17.5606,2021-12-15,Spider-Man: No Way Home,7.937,21280,200000000,148,1921847111,"['Marvel Studios', 'Pascal Pictures', 'Columbia Pictures']",['United States of America']
+"[10751, 35, 16, 12]",862,en,Toy Story,17.5585,1995-11-22,Toy Story,7.97,19295,30000000,81,394436586,['Pixar'],['United States of America']
+"[18, 36]",872585,en,Oppenheimer,17.5194,2023-07-19,Oppenheimer,8.045,10963,100000000,181,952000000,"['Syncopy', 'Universal Pictures', 'Atlas Entertainment', 'Breakheart Films', 'Peters Creek Entertainment']","['United Kingdom', 'United States of America']"
+"[12, 14]",767,en,Harry Potter and the Half-Blood Prince,17.4938,2009-07-15,Harry Potter and the Half-Blood Prince,7.682,20254,250000000,153,933959197,"['Warner Bros. Pictures', 'Heyday Films']","['United Kingdom', 'United States of America']"
+"[27, 53]",512198,en,Dead Bride,17.4789,2025-01-09,Dead Bride,4.75,4,0,83,0,['Metrovideo'],['Italy']
+[99],417504,pt,Divinas Divas,17.437,2016-10-06,Divine Divas,7.6,19,0,110,0,['Daza Filmes'],['Brazil']
+"[27, 53]",507089,en,Five Nights at Freddy's,17.4272,2023-10-25,Five Nights at Freddy's,7.373,4623,20000000,110,297144130,"['Blumhouse Productions', 'Scott Cawthon Productions']",['United States of America']
+"[35, 18, 10749]",13,en,Forrest Gump,17.4205,1994-06-23,Forrest Gump,8.463,28860,55000000,142,677387716,"['Paramount Pictures', 'The Steve Tisch Company', 'Wendy Finerman Productions']",['United States of America']
+"[28, 80, 53, 12, 9648]",385687,en,Fast X,17.3778,2023-05-17,Fast X,7.015,6106,340000000,142,704709660,"['Universal Pictures', 'Original Film', 'One Race', 'Perfect Storm Entertainment']",['United States of America']
+"[878, 12]",438631,en,Dune,17.2724,2021-09-15,Dune,7.777,14117,165000000,155,407573628,['Legendary Pictures'],['United States of America']
+"[28, 12, 18, 36]",360249,no,Birkebeinerne,17.195,2016-02-12,The Last King,5.7,232,5233963,99,0,"['Proton Cinema', 'Newgrange Pictures', 'Paradox Produksjon', 'Nordisk Film Denmark']","['Denmark', 'Hungary', 'Ireland', 'Norway']"
+"[18, 53]",974576,en,Conclave,17.1605,2024-10-25,Conclave,7.199,3007,20000000,120,115657988,"['FilmNation Entertainment', 'Indian Paintbrush', 'House Productions']","['United Kingdom', 'United States of America']"
+"[35, 53, 18]",496243,ko,기생충,17.1466,2019-05-30,Parasite,8.496,19713,11363000,133,257591776,['Barunson E&A'],['South Korea']
+"[12, 28, 14]",564,en,The Mummy,17.1203,1999-04-16,The Mummy,6.95,9588,80000000,124,415885488,['Alphaville Films'],['United States of America']
+"[27, 53]",955569,fr,"Arthur, malédiction",17.1113,2022-06-29,Arthur: Malediction,3.338,130,2400000,87,1874343,"['Apollo Films', 'EuropaCorp', 'Kinology', 'Luc Besson Production']",['France']
+"[27, 878]",945961,en,Alien: Romulus,17.097,2024-08-13,Alien: Romulus,7.176,4096,80000000,119,350865342,"['20th Century Studios', 'Scott Free Productions', 'Brandywine Productions']",['United States of America']
+"[53, 10749]",26674,en,Wild Side,17.0756,1996-06-22,Wild Side,5.7,50,3500000,96,0,"['Nu Image', 'Mondofin B.V.', 'Film4 Productions']","['United Kingdom', 'United States of America', 'Netherlands']"
+"[16, 12, 14, 10751]",823219,lv,Straume,17.0062,2024-08-29,Flow,8.132,2447,3700000,85,17660107,"['Dream Well Studio', 'Sacrebleu Productions', 'Take Five', 'ARTE France Cinéma', 'RTBF']","['Latvia', 'Belgium', 'France']"
+"[18, 16, 10751, 35]",51052,en,Arthur Christmas,17.002,2011-11-10,Arthur Christmas,6.766,1558,10000000,97,151300000,"['Columbia Pictures', 'Sony Pictures Animation', 'Aardman']","['United Kingdom', 'United States of America']"
+"[27, 10749]",1242011,en,Together,16.9061,2025-07-28,Together,7.126,702,17000000,102,32273161,"['Picturestart', 'Tango Entertainment', '30WEST', 'Princess Pictures', '1.21 Entertainment', 'Project Foxtrot']","['Australia', 'United States of America']"
+"[28, 878]",603,en,The Matrix,16.8943,1999-03-31,The Matrix,8.235,27004,63000000,136,463517383,"['Village Roadshow Pictures', 'Groucho II Film Partnership', 'Silver Pictures', 'Warner Bros. Pictures']",['United States of America']
+"[53, 80, 35]",680,en,Pulp Fiction,16.8903,1994-09-10,Pulp Fiction,8.488,29285,8000000,154,213928762,"['Miramax', 'A Band Apart', 'Jersey Films']",['United States of America']
+"[12, 14, 28]",285,en,Pirates of the Caribbean: At World's End,16.7937,2007-05-19,Pirates of the Caribbean: At World's End,7.264,15032,300000000,169,961691209,"['Jerry Bruckheimer Films', 'Second Mate Productions', 'Walt Disney Pictures']",['United States of America']
+[28],254049,en,Mission: Killfast,16.76,1991-05-15,Mission: Killfast,4.0,11,0,97,0,['Cinema Features'],['United States of America']
+[27],1151031,en,Bring Her Back,16.7555,2025-05-28,Bring Her Back,7.4,1172,15000000,104,39123752,"['Causeway Films', 'Blue Bear', 'Salmira Productions', 'A24', 'South Australian Film Corporation']","['Australia', 'United States of America']"
+[18],1053630,tl,Bugso,16.7453,2022-12-26,Bugso,4.9,10,0,104,0,"['Viva Films', 'Vivamax']",['Philippines']
+"[18, 10749, 53]",87936,en,Beautiful Stranger,16.7322,1954-07-13,Beautiful Stranger,5.0,16,0,89,0,['Marksman Productions Ltd.'],['United Kingdom']
+"[28, 18]",361743,en,Top Gun: Maverick,16.7218,2022-05-21,Top Gun: Maverick,8.165,10341,170000000,131,1488732821,"['Skydance Media', 'Don Simpson/Jerry Bruckheimer Films', 'Paramount Pictures']",['United States of America']
+"[35, 18]",1268552,en,Fran the Man,16.713,2025-04-11,Fran the Man,5.9,10,0,89,0,['Forty Foot Pictures'],['Ireland']
+"[12, 28, 14]",1865,en,Pirates of the Caribbean: On Stranger Tides,16.6656,2011-05-15,Pirates of the Caribbean: On Stranger Tides,6.562,14582,379000000,136,1046721266,"['Walt Disney Pictures', 'Jerry Bruckheimer Films', 'Moving Picture Company']","['United Kingdom', 'United States of America']"
+"[12, 14]",675,en,Harry Potter and the Order of the Phoenix,16.61,2007-07-08,Harry Potter and the Order of the Phoenix,7.674,20285,150000000,138,938212738,"['Warner Bros. Pictures', 'Heyday Films']","['United Kingdom', 'United States of America']"
+"[18, 53]",550,en,Fight Club,16.6023,1999-10-15,Fight Club,8.438,30996,63000000,139,100853753,"['Fox 2000 Pictures', 'Regency Enterprises', 'Linson Entertainment', '20th Century Fox', 'Taurus Film']","['Germany', 'United States of America']"
+[53],479366,en,Deadly Exposé,16.5963,2017-05-01,Deadly Exposé,4.9,12,0,87,0,"['The Cartel', 'MarVista Entertainment']",['United States of America']
+"[14, 18, 10752]",1417,es,El laberinto del fauno,16.5955,2006-10-11,Pan's Labyrinth,7.757,11107,19000000,118,83258226,"['Estudios Picasso', 'Esperanto Filmoj', 'Tequila Gang', 'Telecinco']","['Mexico', 'Spain', 'United States of America']"
+"[878, 28, 53]",34851,en,Predators,16.5636,2010-07-07,Predators,6.294,4417,40000000,107,127200000,"['Davis Entertainment', '20th Century Fox', 'Dune Entertainment', 'Troublemaker Studios']",['United States of America']
+"[12, 14]",12445,en,Harry Potter and the Deathly Hallows: Part 2,16.4902,2011-07-12,Harry Potter and the Deathly Hallows: Part 2,8.083,21425,125000000,130,1341511219,"['Warner Bros. Pictures', 'Heyday Films']","['United Kingdom', 'United States of America']"
+"[18, 35]",350,en,The Devil Wears Prada,16.4509,2006-06-29,The Devil Wears Prada,7.391,12604,35000000,109,326706115,"['Fox 2000 Pictures', '20th Century Fox', 'Wendy Finerman Productions']",['United States of America']
+[28],62201,hi,शहँशाह,16.4017,1988-01-29,Shahenshah,6.2,23,0,180,0,['Vision Film'],['India']
+"[35, 10749]",957119,en,Sidelined: The QB and Me,16.3361,2025-02-06,Sidelined: The QB and Me,6.096,104,0,99,2,"['Great Pacific Media', 'Thunderbird Entertainment', 'Wattpad', 'Marshall Arts Studios']",['Canada']
+"[80, 18, 53]",90187,it,La orca,16.3045,1976-06-01,La Orca,5.2,26,0,90,0,"['Stefano Film', ""Serena Film '75""]",['Italy']
+"[12, 28, 878]",10138,en,Iron Man 2,16.2527,2010-04-28,Iron Man 2,6.847,21843,200000000,124,623933331,"['Marvel Studios', 'Fairview Entertainment', 'Marvel Entertainment']",['United States of America']
+"[10752, 28, 36]",652,en,Troy,16.1944,2004-05-13,Troy,7.2,10701,175000000,163,497409852,"['Warner Bros. Pictures', 'Plan B Entertainment', 'Radiant Productions', 'Helena Productions']","['United Kingdom', 'United States of America']"
+"[27, 53]",873967,en,The Devil’s Trap,16.1371,2024-11-01,The Devil’s Trap,7.6,5,0,90,0,['Bulldog Brothers Entertainment'],['United States of America']
+"[10749, 18]",1252309,es,Pídeme lo que quieras,16.0992,2024-11-29,Tell Me What You Want,6.183,251,0,114,2265661,"['Versus Entertainment', 'LyO Media', 'Warner Bros. Entertainment España', '4 Cats Pictures']",['Spain']
+[27],14001,en,Dead Silence,13.887,2007-03-16,Dead Silence,6.45,2372,20000000,89,22382047,"['Evolution Entertainment', 'Universal Pictures', 'Twisted Pictures']",['United States of America']
+"[35, 18]",1003504,fr,On ira,13.5394,2025-03-12,We Will Go,7.264,87,0,97,0,"['Bonne Pioche', 'Carnaval Productions']",['France']
+"[28, 53, 35]",749170,en,Heads of State,14.6829,2025-06-24,Heads of State,6.871,842,100,117,0,"['The Safran Company', 'Big Indie Pictures', 'Amazon MGM Studios', 'Potboiler Productions']","['United States of America', 'United Kingdom']"
+"[35, 18, 10749]",1267905,en,The Roses,15.6308,2025-08-27,The Roses,6.8,331,30600000,105,51498093,"['Searchlight Pictures', 'South of the River Pictures', 'SunnyMarch', 'Delirious Media']","['United Kingdom', 'United States of America']"
+"[16, 18]",86819,cs,Alois Nebel,14.9244,2011-09-04,Alois Nebel,7.145,38,0,84,0,['Universal Production Partners'],"['Czech Republic', 'Germany']"
+"[16, 28, 12, 878]",569094,en,Spider-Man: Across the Spider-Verse,15.8675,2023-05-31,Spider-Man: Across the Spider-Verse,8.338,8030,100000000,140,690897910,"['Columbia Pictures', 'Sony Pictures Animation', 'Lord Miller', 'Pascal Pictures', 'Arad Productions', 'Marvel Entertainment']",['United States of America']
+[37],253837,en,Utah Blaine,13.1497,1957-02-01,Utah Blaine,6.6,6,0,75,0,"['Columbia Pictures', 'Clover Productions']",['United States of America']
+"[12, 14, 28]",121,en,The Lord of the Rings: The Two Towers,15.964,2002-12-18,The Lord of the Rings: The Two Towers,8.411,23107,79000000,179,926287400,"['New Line Cinema', 'WingNut Films', 'The Saul Zaentz Company']","['New Zealand', 'United States of America']"
+[27],11879,en,Near Dark,12.2212,1987-10-02,Near Dark,6.851,824,5000000,94,3400000,"['DEG', 'F/M', 'Near Dark Joint Venture']",['United States of America']
+[35],312629,tl,John en Marsha '86: TNT sa Amerika,14.4515,1986-02-28,John en Marsha '86: TNT sa Amerika,0.0,0,0,135,0,['RVQ Productions'],['Philippines']
+"[35, 10749]",309875,sv,Micke & Veronica,15.2182,2014-12-25,Micke & Veronica,5.639,18,0,99,0,"['StellaNova Film', 'SF Studios', 'Film i Väst']",['Sweden']
+[18],349064,es,Cuernavaca,15.5918,2018-09-07,Seeds,5.4,13,2000000,88,0,"['Cinema Máquina', 'Pisito Trece Producciones']",['Mexico']
+"[80, 18, 27]",32449,en,Natural Enemy,13.9981,1996-12-31,Natural Enemy,4.313,16,4500000,88,0,"['Filmline International', 'Phoenician Films']","['Canada', 'United States of America']"
+"[10749, 14, 10751, 18]",150689,en,Cinderella,15.7793,2015-03-06,Cinderella,6.827,7250,95000000,105,543514353,"['Walt Disney Pictures', 'Genre Films', 'Beagle Pug Films', 'Allison Shearmur Productions']","['United Kingdom', 'United States of America']"
+"[18, 10749]",31304,sv,En kärlekshistoria,15.3631,1970-04-24,A Swedish Love Story,7.019,160,0,115,0,['Europa Film'],['Sweden']
+[35],42299,en,Busy Bodies,15.5481,1933-10-07,Busy Bodies,7.3,86,0,19,0,"['Hal Roach Studios', 'Metro-Goldwyn-Mayer']",['United States of America']
+"[37, 35, 80]",648878,en,Eddington,15.2128,2025-07-16,Eddington,6.5,473,25000000,148,13570360,"['A24', 'Square Peg', '828 Productions', 'IPR.VC', 'Access Entertainment']","['United States of America', 'Finland']"
+"[27, 53]",646683,en,The Exorcism,15.6508,2024-05-30,The Exorcism,5.008,386,22000000,96,12610418,"['Miramax', 'Outerbanks Entertainment']",['United States of America']
+"[10402, 35]",975225,en,Spinal Tap II: The End Continues,14.8129,2025-09-12,Spinal Tap II: The End Continues,6.6,23,22600000,84,1674926,['Castle Rock Entertainment'],['United States of America']
+"[10751, 16, 12, 35]",953,en,Madagascar,14.7681,2005-05-25,Madagascar,6.915,11361,75000000,86,542064525,"['Pacific Data Images', 'DreamWorks Animation']",['United States of America']
+"[28, 12, 53]",13723,en,Missionary Man,15.4848,2007-11-29,Missionary Man,5.2,50,2000000,93,0,"['Andrew Stevens Entertainment', 'Black Chrome Productions', 'Sony Pictures', 'Red Orm Productions Inc.']",['United States of America']
+"[16, 35, 10751]",585,en,"Monsters, Inc.",14.5439,2001-11-01,"Monsters, Inc.",7.847,19242,115000000,92,579700000,['Pixar'],['United States of America']
+[27],1244039,en,Butchers Book Two: Raghorn,13.8637,2024-02-29,Butchers Book Two: Raghorn,4.684,19,0,88,0,"['Grimehouse', 'NW9 Productions', 'Red Hound Entertainment']",['Canada']
+"[28, 878]",47822,en,Eliminators,14.4591,1986-01-31,Eliminators,4.779,61,0,96,4601256,"['Empire Pictures', 'Altar Productions']",['United States of America']
+"[9648, 53, 80]",1290879,en,The Woman in Cabin 10,14.5677,2025-10-09,The Woman in Cabin 10,6.197,652,0,95,0,"['CBS Films', 'The Gotham Group', 'SISTER']",['United States of America']
+"[80, 53]",221868,sv,Innan Frosten,15.3116,2005-01-13,Wallander: Before the Frost,5.6,22,0,89,0,"['Yellow Bird', 'TV4', 'Film i Skåne', 'Canal+', 'DR', 'TV 2', 'MTV', 'ARD Degeto']","['Denmark', 'Finland', 'Germany', 'Norway', 'Sweden']"
+"[18, 53]",713711,en,The Gateway,35.0057,2021-09-03,The Gateway,5.3,75,0,91,0,"['Metalwork Pictures', 'Grindstone Entertainment Group', 'Lionsgate']",['United States of America']
+[35],793511,en,Deadly Cuts,16.028,2021-10-08,Deadly Cuts,4.4,15,0,90,0,"['Fís Éireann/Screen Ireland', 'Myriad Pictures', ""O'Sullivan Productions"", 'Virgin Media Television']",['Ireland']
+"[12, 28, 878]",11,en,Star Wars,14.0042,1977-05-25,Star Wars,8.204,21650,11000000,121,775398007,"['Lucasfilm Ltd.', '20th Century Fox']",['United States of America']
+"[18, 10752, 9648]",386591,tr,Annemin Yarası,15.908,2016-03-03,My Mother's Wound,6.7,42,0,120,0,"['PToT Film', 'BKM']",['Turkey']
+"[10749, 18]",297604,en,Carnal Cravings,13.3051,2006-01-01,Carnal Cravings,4.571,7,0,100,0,['MRG Entertainment'],['United States of America']
+"[35, 27]",98360,en,Cleavagefield,13.4113,2009-04-01,Cleavagefield,4.286,14,0,77,0,[],[]
+"[35, 12]",346698,en,Barbie,15.7283,2023-07-19,Barbie,6.946,10466,145000000,114,1447138421,"['LuckyChap Entertainment', 'Heyday Films', 'NB/GG Pictures', 'Mattel', 'Warner Bros. Pictures']","['United Kingdom', 'United States of America']"
+"[28, 35, 53]",1319895,en,Hostile Takeover,15.1685,2025-08-08,Hostile Takeover,7.125,32,0,89,0,"['Dovetale Media', 'Fun Republic Pictures', 'Julijette', 'Karma Films']",['United States of America']
+"[18, 10749, 53]",216015,en,Fifty Shades of Grey,15.297,2015-02-11,Fifty Shades of Grey,5.879,12164,40000000,125,569651467,"['Universal Pictures', 'Focus Features', 'Michael De Luca Productions', 'Trigger Street Productions']",['United States of America']
+"[53, 18]",802443,en,Deadly Illusions,15.2889,2021-03-18,Deadly Illusions,4.931,343,0,114,0,"['Kiss and Tale Productions', 'Voltage Pictures']",['United States of America']
+[27],1452176,en,Abraham's Boys: A Dracula Story,15.2638,2025-07-11,Abraham's Boys: A Dracula Story,5.5,25,0,89,0,"['RLJE Films', 'Shudder', 'Illium Pictures', 'Tea Shop Productions']",['United States of America']
+"[28, 35, 10751]",1029575,en,The Family Plan,15.2516,2023-12-14,The Family Plan,7.238,1655,0,118,0,"['Municipal Pictures', 'Skydance Media']",['United States of America']
+"[12, 37]",72160,en,Yellowstone Kelly,15.1634,1959-11-11,Yellowstone Kelly,6.1,25,0,91,0,['Warner Bros. Pictures'],['United States of America']
+"[35, 18]",920125,en,White Men Can't Jump,15.1559,2023-05-11,White Men Can't Jump,6.373,280,0,101,0,"['20th Century Studios', 'Khalabo Ink Society', 'Mortal Media']",['United States of America']
+"[35, 18]",37265,it,Così fan tutte,15.1279,1992-02-21,All Ladies Do It,5.004,407,0,93,0,"['Faso Film', 'San Francisco Film']",['Italy']
+[18],821492,fr,Années 20,15.0887,2021-08-28,Roaring 20's,6.1,7,0,85,0,"['Les Idiots', '21juin Cinéma']",['France']
+[35],4247,en,Scary Movie,15.0849,2000-07-07,Scary Movie,6.4,7391,19000000,88,278022760,"['Brad Grey Pictures', 'Gold/Miller Productions', 'Wayans Bros. Entertainment', 'Dimension Films']",['United States of America']
+"[80, 27, 53]",73861,sr,Srpski film,15.0793,2010-01-06,A Serbian Film,5.445,2135,0,104,0,['Contra Film'],['Serbia']
+"[53, 37]",547116,en,Deadman Standing,15.0728,2018-04-15,Deadman Standing,5.0,11,0,93,0,['Prestigious Films'],['United States of America']
+"[28, 9648, 53, 878]",615173,ko,마녀(魔女) Part2. The Other One,15.0672,2022-06-15,The Witch: Part 2. The Other One,7.342,403,0,137,23068596,"['Peppermint & Company', 'Next Entertainment World', 'Studio & New', 'Goldmoon Film', 'Contents Panda', 'Warner Bros. Korea']",['South Korea']
+"[18, 35]",10625,en,Mean Girls,15.0494,2004-04-30,Mean Girls,7.221,9210,17000000,96,130193514,"['Broadway Video', 'Paramount Pictures', 'M.G. Films']",['United States of America']
+[18],1096846,fa,Reading Lolita in Tehran,15.0245,2024-11-21,Reading Lolita in Tehran,7.2,46,0,108,0,"['Eran Riklis Productions', 'Topia Communications', 'Rosamont', 'Minerva Pictures', 'MiC', 'United King Films', 'RAI Cinema', 'WestEnd Films']","['Israel', 'Italy', 'Iran']"
+"[28, 14, 10752]",1155281,zh,封神第二部：战火西岐,14.9864,2025-01-29,Creation of the Gods II: Demon Force,6.442,113,120000000,145,172619925,"['上海摩天之眼文化传媒有限公司', 'Beijing Culture', 'Century Changshengtian Film', 'Alibaba Pictures Group', 'Huaxia Film Distribution', '北京京西文化旅游股份有限公司', '东阳浦天影视文化有限公司']",['China']
+[18],163661,es,Dos Abrazos,14.9681,2007-05-26,Two Embraces,6.077,13,0,96,110,"['Equipment & Film Design', 'Altavista Films', 'Estudios Churubusco Azteca', 'FIDECINE', 'Ollin Studio', 'Vietnam', 'Cletus Catering']",['Mexico']
+"[27, 53]",1251717,en,Vicious,14.9584,2025-09-19,Vicious,5.9,166,0,98,0,"['Atlas Independent', 'Paramount Pictures']",['United States of America']
+"[28, 12, 18]",558449,en,Gladiator II,14.9276,2024-11-13,Gladiator II,6.653,3997,310000000,148,462180717,"['Paramount Pictures', 'Scott Free Productions', 'Lucy Fisher/Douglas Wick Productions']",['United States of America']
+"[16, 18, 36]",488968,ta,Sree Hari Hara Sudhan Swami Ayyappan,14.9177,2017-04-17,Sree Hari Hara Sudhan Swami Ayyappan,9.0,3,0,80,0,['Imagination Promoters'],['India']
+"[18, 10402, 36]",1401281,en,The Testament of Ann Lee,14.86,2025-12-25,The Testament of Ann Lee,0.0,0,10000000,137,0,"['Mid March Media', 'Annapurna Pictures', 'FirstGen Content', 'Mizzel Media', 'Yintai Entertainment', 'Kaplan Morrison', 'Intake Films', 'Film i Väst', 'GötaFilm', 'Proton Cinema', 'ArtClass Films', 'Carte Blanche']","['Cyprus', 'Hungary', 'Sweden', 'United Kingdom', 'United States of America']"
+"[28, 53, 80]",603692,en,John Wick: Chapter 4,14.8394,2023-03-22,John Wick: Chapter 4,7.717,7479,100000000,170,440157245,"['Thunder Road', '87Eleven', 'Studio Babelsberg', 'Lionsgate']","['Germany', 'United States of America']"
+"[28, 12, 14]",122917,en,The Hobbit: The Battle of the Five Armies,14.831,2014-12-10,The Hobbit: The Battle of the Five Armies,7.328,14903,250000000,144,956019788,"['New Line Cinema', 'Metro-Goldwyn-Mayer', 'WingNut Films']","['New Zealand', 'United States of America']"
+"[28, 53]",1154215,fr,Elyas,14.7775,2024-07-03,Elyas,6.146,137,12460000,99,1359330,"['Récifilms', 'France 2 Cinéma', 'Orange Studio']",['France']
+"[28, 53]",507250,en,Dead Shot,14.7024,2023-08-18,Dead Shot,5.371,66,0,92,0,"['Upper Street', 'Piecrust Productions', 'RocketScience', 'Stylopic', 'Highland Midgie Production', 'Lipsync Productions', 'Sky Cinema']",['United Kingdom']
+[18],1364608,en,Anemone,14.6825,2025-10-02,Anemone,6.339,56,11000000,125,1161830,"['Focus Features', 'Plan B Entertainment', 'Absinthe Film Entertainment']","['United Kingdom', 'United States of America']"
+[99],1117644,en,The Mission,14.6618,2023-10-13,The Mission,6.762,21,0,103,0,"['Lightbox Entertainment', 'Mile End Films', 'National Geographic Documentary Films']",['United States of America']
+[99],549599,es,Dos Cataluñas,14.6557,2018-09-28,Two Catalonias,6.5,29,0,116,0,[],['Spain']
+"[16, 10751, 28, 35, 12, 14]",1011985,en,Kung Fu Panda 4,14.6343,2024-03-02,Kung Fu Panda 4,7.029,3275,80000000,94,548040835,['DreamWorks Animation'],['United States of America']
+"[27, 878, 53]",1084199,en,Companion,14.6167,2025-01-22,Companion,7.042,1853,10000000,97,36809101,"['BoulderLight Pictures', 'New Line Cinema', 'Vertigo Entertainment', 'Subconscious', 'Domain Entertainment']",['United States of America']
+[35],818659,pt,Carnaval,14.6003,2021-06-02,Carnaval,5.051,78,0,94,0,['Camisa Listrada'],['Brazil']
+"[10749, 18]",1209723,hi,Yeh Prem Mol Liya,14.5996,,Yeh Prem Mol Liya,0.0,0,0,0,0,"['Mahaveer Jain Films', 'Rajshri Productions']",['India']
+"[12, 35, 878]",105,en,Back to the Future,14.584,1985-07-03,Back to the Future,8.323,21069,19000000,116,381109762,"['Universal Pictures', 'Amblin Entertainment']",['United States of America']
+[18],81467,en,Laura's Toys,14.5684,1975-01-01,Laura's Toys,4.824,17,0,103,0,['High Ground Productions'],['United States of America']
+"[16, 10751, 35]",10193,en,Toy Story 3,13.2682,2010-06-16,Toy Story 3,7.802,15281,200000000,102,1067316101,['Pixar'],['United States of America']
+"[14, 16, 10751]",9479,en,The Nightmare Before Christmas,13.6433,1993-10-09,The Nightmare Before Christmas,7.836,10008,18000000,76,75634409,"['Touchstone Pictures', 'Skellington Productions']",['United States of America']
+"[10770, 10749, 35]",1380983,en,Renovation Romance,15.5079,2024-11-01,Renovation Romance,6.167,3,0,88,0,"['All Canadian Entertainment', 'Brad Krevoy Television', 'Renovation Romance']",['Canada']
+[27],1059091,en,Camp Blood 666 Part 2: Exorcism of the Clown,14.3527,2023-02-27,Camp Blood 666 Part 2: Exorcism of the Clown,3.136,11,0,72,0,['Cult Cinema'],['United States of America']
+"[10751, 35, 16, 878]",20352,en,Despicable Me,12.8155,2010-07-08,Despicable Me,7.254,15684,69000000,95,543284256,"['Illumination', 'Universal Pictures']",['United States of America']
+"[80, 53, 18]",475557,en,Joker,12.4997,2019-10-01,Joker,8.1,26978,55000000,122,1078958629,"['Warner Bros. Pictures', 'Joint Effort', 'Village Roadshow Pictures', 'Bron Studios', 'DC Films']","['Canada', 'United States of America']"
+"[35, 53, 80, 27]",934201,en,The Prank,13.0994,2024-03-15,The Prank,5.571,14,0,90,0,"['XRM Media', 'Sneak Preview Productions']",['United States of America']
+"[10749, 53, 18]",166089,es,Alacrán enamorado,14.4625,2013-04-12,Scorpion in Love,6.333,30,0,100,0,[],['Spain']
+"[35, 28, 18]",977223,en,Polite Society,13.5926,2023-04-27,Polite Society,6.305,195,0,104,0,"['Working Title Films', 'Parkville Pictures']",['United Kingdom']
+"[12, 35, 10751]",11459,en,Sky High,13.0531,2005-07-29,Sky High,6.25,2393,35000000,99,86369815,"['Max Stronghold Productions Inc.', 'Walt Disney Pictures', 'Gunn Films']",['United States of America']
+"[10751, 14, 12]",12155,en,Alice in Wonderland,13.976,2010-03-03,Alice in Wonderland,6.636,14464,200000000,108,1025467110,"['Walt Disney Pictures', 'Roth Films', 'Team Todd', 'Tim Burton Productions', 'The Zanuck Company']",['United States of America']
+"[27, 53]",85162,en,Deadly Dreams,13.9281,1988-10-26,Deadly Dreams,4.8,20,0,79,0,"['Pacific Trust', 'Concorde Pictures']",['United States of America']
+"[18, 10749]",1549508,tl,Unli Pop,10.955,2025-10-28,Unli Pop,7.0,1,0,76,0,['Vivamax'],['Philippines']
+"[878, 35, 28]",605722,en,Long Distance,13.9396,2024-07-12,Long Distance,6.5,211,0,87,0,"['DreamWorks Pictures', 'Reliance Entertainment', 'Automatik Entertainment', 'Speck Gordon', 'Amblin Partners']","['United States of America', 'India']"
+"[10749, 35, 10770]",308143,en,Coffee Shop,14.3224,2014-11-12,Coffee Shop,5.944,81,0,88,0,"['Lifetime', 'MarVista Entertainment', 'Salt Entertainment Group']",['United States of America']
+"[18, 28]",216791,en,Deadly Heroes,14.305,1993-10-01,Deadly Heroes,3.875,8,0,105,0,['21st Century Film Corporation'],['United States of America']
+"[14, 27]",27522,de,Das Wachsfigurenkabinett,14.2955,1924-11-13,Waxworks,6.4,65,0,83,0,['Neptune-Film A.G.'],['Germany']
+"[53, 27]",360784,en,Hidden,14.2819,2015-09-15,Hidden,6.906,1097,0,83,0,"['Primal Pictures', 'Warner Bros. Pictures', 'Vertigo Entertainment']",['United States of America']
+[53],213555,en,Carnal Crimes,14.2635,1991-09-04,Carnal Crimes,4.306,18,0,94,0,"['Axis Films International', 'Gernert/Garroni/Hippolyte Production']",['United States of America']
+"[10749, 18]",4478,en,Indecent Proposal,14.2228,1993-04-07,Indecent Proposal,6.398,1538,38000000,117,266614059,['Paramount Pictures'],['United States of America']
+"[27, 53]",1034541,en,Terrifier 3,14.2206,2024-10-09,Terrifier 3,6.8,1801,2000000,125,90322103,"['Cineverse', 'Bloody Disgusting', 'Dark Age Cinema', 'Fuzz on the Lens Productions', 'The Coven']",['United States of America']
+"[27, 18, 53]",1278950,en,The Ritual,14.2185,2025-04-18,The Ritual,5.919,236,0,98,3195869,"['Cinemachineshop', 'Redbird Entertainment', 'Andrew Stevens Entertainment', 'MetaFilms', 'Baweja Studios', 'BondIt Media Capital', 'Isro Productions', 'IFeelYouFilms', 'LB Entertainment', 'Jeff Rice Films', 'Eyevox', 'XYZ Films']",['United States of America']
+[],305920,de,Sonnenflecken,14.1939,1998-01-01,Sunspots,3.0,2,0,25,0,['Filmakademie Wien'],['Austria']
+"[878, 80, 53]",1020094,en,Time Addicts,14.1693,2023-10-27,Time Addicts,5.9,25,0,93,0,"['Exile Productions', 'VicScreen']",['Australia']
+"[10749, 18, 35]",200727,en,"Love, Rosie",14.1545,2014-10-16,"Love, Rosie",7.814,6390,0,102,4439431,"['Constantin Film', 'Canyon Creek Films']","['United Kingdom', 'Germany']"
+"[27, 878]",348,en,Alien,14.1379,1979-05-25,Alien,8.166,15745,11000000,117,104931801,"['Brandywine Productions', 'Twentieth Century-Fox Productions', 'Ronald Shusett Productions']","['United States of America', 'United Kingdom']"
+"[35, 10749]",869166,da,Venuseffekten,14.1377,2021-11-18,The Venus Effect,6.8,13,0,105,0,['MOTOR'],['Denmark']
+"[28, 12, 878]",823464,en,Godzilla x Kong: The New Empire,14.1307,2024-03-27,Godzilla x Kong: The New Empire,7.076,4397,150000000,115,571750016,['Legendary Pictures'],['United States of America']
+"[27, 878, 53]",914215,en,Humane,14.1296,2024-04-26,Humane,5.4,197,0,93,0,"['Victory Man', 'Elevation Pictures', 'Prospero Pictures']",['Canada']
+"[16, 35, 10751, 14]",2062,en,Ratatouille,14.11,2007-06-28,Ratatouille,7.833,17924,150000000,111,623726000,['Pixar'],['United States of America']
+[18],494891,en,The Girl Who Wasn't Missing,14.1077,2011-01-01,The Girl Who Wasn't Missing,1.0,1,0,70,0,['Mad Sin Cinema'],['United States of America']
+"[18, 80]",640,en,Catch Me If You Can,14.1057,2002-12-16,Catch Me If You Can,7.979,16500,52000000,141,352114312,"['Kemp Company', 'Splendid Pictures', 'DreamWorks Pictures', 'Parkes+MacDonald Production']",['United States of America']
+[35],290562,tl,Kisame Street,14.1049,1976-12-25,Kisame Street,0.0,0,0,0,0,['RVQ Productions'],['Philippines']
+[27],183412,en,Dead Souls,14.0886,2012-10-11,Dead Souls,4.7,60,0,93,0,"['Flavorlab', 'Screen Media Ventures', 'Chiller Films', 'Synthetic Cinema International', 'Synthetic Productions']",['United States of America']
+"[27, 53]",694,en,The Shining,12.5169,1980-05-23,The Shining,8.2,18338,19000000,144,44781695,"['Warner Bros. Pictures', 'Peregrine', 'Hawk Films', 'The Producer Circle Co.']","['United Kingdom', 'United States of America']"
+"[28, 36, 18, 12, 10752]",1051486,en,Stockholm Bloodbath,12.9082,2024-01-19,Stockholm Bloodbath,6.158,38,0,145,0,"['Viaplay Studios', 'Nordisk Film Sweden']","['Denmark', 'Sweden']"
+"[80, 28]",96460,it,Roma violenta,12.1767,1975-08-13,Violent Rome,6.0,32,0,86,0,['Flaminia Produzioni Cinematografiche'],['Italy']
+"[878, 12]",693134,en,Dune: Part Two,15.3209,2024-02-27,Dune: Part Two,8.133,7205,190000000,167,714844358,['Legendary Pictures'],['United States of America']
+"[16, 35, 10751, 12]",14160,en,Up,13.405,2009-05-28,Up,7.959,21086,175000000,96,735103954,['Pixar'],['United States of America']
+"[12, 16, 35, 10751, 14]",11688,en,The Emperor's New Groove,11.8035,2000-12-15,The Emperor's New Groove,7.557,7076,100000000,78,169327687,['Walt Disney Feature Animation'],['United States of America']
+"[28, 12, 14]",639933,en,The Northman,12.6872,2022-04-07,The Northman,7.0,4778,70000000,137,69633110,"['Regency Enterprises', 'New Regency Pictures', 'Square Peg', 'Focus Features']",['United States of America']
+"[18, 10749]",1337411,tl,Obsesyon,13.6574,2025-07-04,Obsesyon,7.0,7,0,0,0,['Vivamax'],['Philippines']
+"[18, 14, 10749]",410119,cn,足本玉蒲團,11.3164,1987-10-15,Yu Pui Tsuen II,5.2,27,0,90,0,[],['Hong Kong']
+"[99, 80]",1564346,pt,Caso Eloá: Refém ao Vivo,11.8214,2025-11-12,Eloá the Hostage: Live on TV,7.9,15,0,85,0,[],['Brazil']
+"[28, 12, 53]",539972,en,Kraven the Hunter,13.9749,2024-12-11,Kraven the Hunter,6.468,2095,130000000,127,62076533,"['Columbia Pictures', 'Matt Tolmach Productions', 'Arad Productions']",['United States of America']
+"[18, 53, 10752]",16869,en,Inglourious Basterds,14.56,2009-08-02,Inglourious Basterds,8.2,23410,70000000,153,321457747,"['Universal Pictures', 'The Weinstein Company', 'A Band Apart', 'Zehnte Babelsberg Film', 'Visiona Romantica']","['Germany', 'United States of America']"
+"[16, 10751, 12]",430474,en,Deep,11.4254,2017-05-11,Deep,6.027,147,6000000,92,10972300,"['Grindstone Entertainment Group', 'The Thinklab', 'The Kraken Films', 'uMedia', 'Propulsion', 'Dragon Dreams', 'Silver Reel', 'Grid Animation']","['Belgium', 'China', 'Spain', 'Switzerland', 'United Kingdom', 'United States of America']"
+"[80, 9648, 53]",807,en,Se7en,13.87,1995-09-22,Se7en,8.377,22293,33000000,127,327311859,"['New Line Cinema', 'Juno Pix', 'Arnold Kopelson Productions']",['United States of America']
+"[28, 53, 80, 12]",14452,en,Kill Switch,13.8551,2008-10-06,Kill Switch,4.521,118,10000000,92,0,"['Nu Image', 'Insight Film Studios', 'CineTel Films', 'Peace Arch Entertainment Group', 'Steamroller Productions', 'Two 4 The Money Media']","['Canada', 'United States of America']"
+"[28, 878, 12]",786892,en,Furiosa: A Mad Max Saga,13.8545,2024-05-22,Furiosa: A Mad Max Saga,7.461,4494,168000000,149,174287546,"['Warner Bros. Pictures', 'Kennedy Miller Mitchell', 'Domain Entertainment']","['Australia', 'United States of America']"
+"[35, 27, 878]",611639,en,Dead Dicks,13.8448,2019-07-25,Dead Dicks,5.5,29,0,83,0,"['Postal Code Films', 'Red Clay Pictures']",['Canada']
+"[878, 27, 35]",1323409,ro,Dracula,13.837,2025-10-15,Dracula,7.0,2,2000000,170,10647,"['Saga Film', 'Nabis Filmgroup', 'Bord Cadre Films', 'Paul Thiltges Distributions', 'RT Features', 'Sovereign Films', 'microFILM', 'Samsa Film']","['Romania', 'Austria', 'Switzerland', 'Luxembourg', 'Brazil', 'United Kingdom']"
+"[27, 53]",1422096,en,Good Boy,13.8074,2025-10-01,Good Boy,6.8,281,70000,73,8770110,['What’s Wrong with Your Dog'],['United States of America']
+"[18, 10749]",1294203,en,My Fault: London,13.8045,2025-02-12,My Fault: London,7.432,488,0,118,0,"['42', 'Pokeepsie Films', 'Amazon MGM Studios']","['Spain', 'United Kingdom', 'United States of America']"
+"[27, 53, 9648]",477036,en,The Sonata,13.7857,2018-11-15,The Sonata,4.775,60,0,88,0,"['CTB Film Company', 'Tasse Film', 'ARRI Media', 'Featuristic Films', 'The Project']","['Russia', 'France', 'United Kingdom', 'Latvia']"
+"[10751, 14]",314062,de,Die Schneekönigin,13.7799,2014-10-16,The Snow Queen,5.9,9,0,85,0,"['ZDF', 'Kinderfilm', 'Visual Norden']","['Finland', 'Germany']"
+"[35, 10749]",372921,ko,공즉시색,13.7746,2015-12-01,Mutual Relations,6.5,19,0,90,0,['Shamon Freitas and Company'],['South Korea']
+[18],271890,tr,Otobüs Yolcuları,13.7661,1961-12-30,Otobüs Yolcuları,5.8,4,0,99,0,[],['Turkey']
+"[27, 53]",138843,en,The Conjuring,13.7517,2013-07-18,The Conjuring,7.54,12337,13000000,112,321293998,"['Evergreen Media Group', 'New Line Cinema', 'The Safran Company']",['United States of America']
+"[18, 36]",511,pl,Ziemia obiecana,13.7382,1975-02-21,The Promised Land,7.282,78,0,179,0,"['Zespół Filmowy ""X""']",['Poland']
+"[28, 18, 36]",1185528,zh,射雕英雄传：侠之大者,13.7243,2025-01-29,Legends of the Condor Heroes: The Gallants,6.9,74,0,147,81550000,"['China Film Group Corporation', 'Lian Ray Pictures', 'Zhejiang Hengdian Film Production', 'China Film Creative', 'Tao Piao Piao', 'Weibo Corporation', 'Film Workshop', 'Taurus Film']",['China']
+[18],1266990,tl,Kulong,13.6875,2024-05-24,Kulong,5.333,6,0,48,0,['Vivamax'],['Philippines']
+"[28, 18, 12]",98,en,Gladiator,13.6814,2000-05-04,Gladiator,8.22,20225,103000000,155,465516248,"['Universal Pictures', 'Scott Free Productions', 'Red Wagon Entertainment', 'Mill Film', 'DreamWorks Pictures']","['United Kingdom', 'United States of America']"
+"[28, 12, 16, 10751]",260513,en,Incredibles 2,13.6789,2018-06-14,Incredibles 2,7.456,13356,200000000,118,1243225667,['Pixar'],['United States of America']
+"[28, 53]",95140,en,Detention,13.6788,2003-07-05,Detention,4.393,61,5000000,98,16324,"['Nu Image', 'GFT Entertainment', 'GFT Detention Films Inc.', 'Millennium Media']",['Canada']
+"[35, 9648]",41981,cs,Fantom Morrisvillu,13.0493,1966-07-15,The Phantom of Morrisville,6.85,10,0,89,0,['Filmové studio Barrandov'],['Czechoslovakia']
+[],685819,ja,人妻スチュワーデス 制服昇天,12.1802,1998-10-23,Married Stewardess: Uniform Ascension,4.7,3,0,61,0,"['Next One', 'Xces Film']",['Japan']
+"[18, 80]",769,en,GoodFellas,13.3364,1990-09-12,GoodFellas,8.453,13786,25000000,145,47072327,"['Winkler Films', 'Warner Bros. Pictures']",['United States of America']
+"[878, 12, 53]",131631,en,The Hunger Games: Mockingjay - Part 1,11.9191,2014-11-19,The Hunger Games: Mockingjay - Part 1,6.815,16381,125000000,123,755356711,"['Lionsgate', 'Color Force']",['United States of America']
+[99],229280,pt,Santo Forte,13.493,1999-08-09,The Mighty Spirit,6.778,9,0,78,0,['Centro de Criação de Imagem Popular (CECIP)'],['Brazil']
+[53],71763,en,Stealing Candy,12.5915,2003-05-14,Stealing Candy,4.895,19,0,83,0,['American World Pictures (AWP)'],['United States of America']
+[35],1327769,es,27 noches,11.4856,2025-09-19,27 Nights,6.4,26,0,108,0,['La Unión de los Ríos'],['Argentina']
+"[27, 53]",1049942,en,Bambi: The Reckoning,13.0535,2025-07-11,Bambi: The Reckoning,5.6,90,325000,80,534030,['Jagged Edge Productions'],['United Kingdom']
+"[10749, 35]",853791,fr,Fragile,14.4812,2021-08-25,"Hard Shell, Soft Shell",6.9,67,0,99,0,"['UNITÉ', 'France 3 Cinéma', 'Canal+', 'Ciné+', 'France Télévisions', 'SofiTVCiné 8', 'Indéfilms Initiative 8', 'h264', 'CNC']",['France']
+"[16, 28, 12, 878]",324857,en,Spider-Man: Into the Spider-Verse,13.4386,2018-12-06,Spider-Man: Into the Spider-Verse,8.396,16603,90000000,117,393602435,"['Columbia Pictures', 'Lord Miller', 'Pascal Pictures', 'Sony Pictures Animation', 'Arad Productions', 'Marvel Entertainment']",['United States of America']
+"[53, 18, 80]",1426776,en,STRAW,13.4882,2025-06-05,STRAW,7.818,867,0,105,0,['Tyler Perry Studios'],['United States of America']
+[35],62029,it,Bingo Bongo,12.0324,1982-12-23,Bingo Bongo,5.7,163,0,102,0,['Intercapital'],['Italy']
+"[878, 12, 28, 35]",447365,en,Guardians of the Galaxy Vol. 3,13.1516,2023-05-03,Guardians of the Galaxy Vol. 3,7.932,7785,250000000,150,845550000,"['Marvel Studios', 'Kevin Feige Productions']",['United States of America']
+"[10751, 14]",447273,en,Snow White,13.2489,2025-03-19,Snow White,4.3,1446,270000000,109,205679463,"['Walt Disney Pictures', 'Marc Platt Productions']",['United States of America']
+[18],269955,ko,인간중독,13.1124,2014-05-14,Obsessed,6.682,77,0,132,0,"['Next Entertainment World', 'Finecut', 'Iron Pack']",['South Korea']
+"[27, 28, 53, 878]",74471,en,The Dead,13.3917,2010-08-30,The Dead,5.511,185,0,105,0,['Indelible Productions'],['United Kingdom']
+"[12, 10751, 16, 28, 35]",177572,en,Big Hero 6,13.3872,2014-10-24,Big Hero 6,7.727,16185,165000000,102,657870525,['Walt Disney Animation Studios'],['United States of America']
+[53],645710,en,The Voyeurs,13.3642,2021-08-25,The Voyeurs,6.528,1082,0,117,0,['Divide / Conquer'],['United States of America']
+[],547796,en,Sincerity III,13.3615,1978-01-01,Sincerity III,3.5,2,0,35,0,[],['United States of America']
+"[27, 35]",1124620,en,The Monkey,13.3556,2025-02-14,The Monkey,6.0,1097,10000000,97,68871071,"['Atomic Monster', 'C2 Motion Picture Group', 'Range Media Partners', 'Oddfellows Entertainment', 'The Safran Company', 'Stars Collective']","['Canada', 'United States of America']"
+[99],533658,en,Friedkin Uncut,13.342,2018-11-05,Friedkin Uncut,7.0,44,0,107,0,['Quoiat Films'],['Italy']
+"[28, 12, 878]",559,en,Spider-Man 3,13.3409,2007-05-01,Spider-Man 3,6.447,14780,258000000,139,894983373,"['Laura Ziskin Productions', 'Marvel Studios', 'Columbia Pictures']",['United States of America']
+"[18, 10749]",19554,en,Elvis & Anabelle,13.3359,2007-03-10,Elvis & Anabelle,6.8,97,0,106,0,"['Burnt Orange Productions', 'Goldcrest']","['United Kingdom', 'United States of America']"
+"[53, 18, 9648]",183026,tl,Rigodon,13.3324,2012-11-21,Rigodon,5.719,16,22361,85,31307,"['Reality Entertainment', 'Viva Films']",['Philippines']
+"[18, 53, 10749]",997113,en,Hedda,13.2912,2025-10-22,Hedda,5.083,54,0,107,8393,"['Plan B Entertainment', 'Viva Maude', 'Orion Pictures']",['United States of America']
+"[16, 10751, 12, 18, 35]",150540,en,Inside Out,13.2886,2015-06-17,Inside Out,7.91,22928,175000000,95,857611174,['Pixar'],['United States of America']
+[],1126629,en,Live Show 4,13.2767,2023-05-10,Live Show 4,0.0,0,0,0,0,[],[]
+"[27, 53]",1373445,en,V/H/S/Halloween,13.2539,2025-09-19,V/H/S/Halloween,6.287,143,0,115,0,"['Shudder', 'Cinepocalypse', 'Bloody Disgusting', 'Studio71', 'Image Nation Abu Dhabi', 'Spooky Pictures', 'Speed Demon Productions']","['United States of America', 'United Arab Emirates']"
+"[18, 36]",549509,en,The Brutalist,13.2491,2024-12-20,The Brutalist,6.956,1404,9600000,201,50145227,"['Brookstreet Pictures', 'Kaplan Morrison', 'Intake Films', 'Andrew Lauren Productions', 'Lipsync Productions', 'Richmond Pictures', 'Meyohas Studio', 'Carte Blanche', 'Pierce Capital Entertainment']","['United Kingdom', 'United States of America']"
+"[12, 878, 28]",299534,en,Avengers: Endgame,13.2431,2019-04-24,Avengers: Endgame,8.237,26934,356000000,181,2799439100,['Marvel Studios'],['United States of America']
+"[16, 35, 10751, 12]",425,en,Ice Age,13.2424,2002-03-14,Ice Age,7.366,13902,59000000,81,383257136,"['Blue Sky Studios', '20th Century Fox']",['United States of America']
